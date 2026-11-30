@@ -5577,3 +5577,45 @@ projects:
   author_type: "GitHub"
   link: "https://github.com/SamLovick/Prusa-Firmware-ESP32-Cam"
   homepage: catalog
+
+- name:
+    en: "OUI SPY Recon Companion App"
+    zh: "OUI SPY Recon 无线检测配套应用"
+  description:
+    en: "A companion app for OUI SPY wireless-detection boards, including the Seeed Studio XIAO ESP32-S3-based OUI SPY. The XIAO runs the radio-detection firmware and sends observations to the app over Bluetooth or USB; the Android, macOS and Linux app presents device detections, maps and firmware updates."
+    zh: "面向 OUI SPY 无线检测设备的配套应用，支持基于 Seeed Studio XIAO ESP32-S3 的 OUI SPY。XIAO 运行无线检测固件，通过蓝牙或 USB 向应用传送观测数据；Android、macOS 和 Linux 应用负责展示设备检测信息、地图与固件更新。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 11
+  release_date: 2026-11-24
+  author:
+    en: "colonelpanichacks"
+    zh: "colonelpanichacks"
+  author_type: "GitHub"
+  link: "https://github.com/colonelpanichacks/oui-spy-recon-app"
+  image: "https://raw.githubusercontent.com/colonelpanichacks/oui-spy-recon-app/main/img/banner.png"
+  homepage: featured
+
+- name:
+    en: "Go Haystack Personal Bluetooth Beacons"
+    zh: "Go Haystack 个人物品蓝牙信标"
+  description:
+    en: "Go and TinyGo tools for locating personal Bluetooth devices through Apple's Find My network using OpenHaystack and Macless-Haystack. Supported Seeed Studio XIAO nRF52840, ESP32-C3 and ESP32-S3 boards run the Bluetooth beacon firmware; the Go tools generate device keys and flash the boards."
+    zh: "使用 Go 与 TinyGo 编写的个人蓝牙设备定位工具，结合 OpenHaystack 和 Macless-Haystack，通过 Apple Find My 网络查找个人物品。支持的 Seeed Studio XIAO nRF52840、ESP32-C3 和 ESP32-S3 运行蓝牙信标固件，Go 工具负责生成设备密钥并烧录开发板。"
+  board: "XIAO nRF52840 (XIAO BLE), XIAO ESP32-C3, XIAO ESP32-S3"
+  category:
+    en: "Telecommunication"
+    zh: "通信"
+  year: 2025
+  month: 1
+  release_date: 2025-01-09
+  author:
+    en: "hybridgroup"
+    zh: "hybridgroup"
+  author_type: "GitHub"
+  link: "https://github.com/hybridgroup/go-haystack"
+  image: "https://raw.githubusercontent.com/hybridgroup/go-haystack/main/images/tinygo-beacons.jpg"
+  homepage: featured

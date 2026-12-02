@@ -5619,3 +5619,32 @@ projects:
   link: "https://github.com/hybridgroup/go-haystack"
   image: "https://raw.githubusercontent.com/hybridgroup/go-haystack/main/images/tinygo-beacons.jpg"
   homepage: featured
+
+- name:
+    en: "CISTREC: Wireless Preclinical Urodynamic Pressure Monitoring Platform"
+  description:
+    en: |-
+      CISTREC is an open-access, wireless, high-resolution pressure monitoring platform designed for preclinical urodynamic studies, built around the Seeed Studio XIAO nRF52840.
+
+      Commercial laboratory urodynamic systems typically cost thousands of dollars and rely on bulky, tethered setups. CISTREC delivers laboratory-grade metrological performance in a compact 2.7 × 5.8 × 3 cm 3D-printed enclosure for approximately US $68.
+
+      The XIAO nRF52840 serves as the core microcontroller, handling high-resolution pressure acquisition and real-time wireless telemetry via Bluetooth Low Energy (BLE 5.0) to a custom Flutter mobile application for live visualization.
+
+      Key validated performance metrics (published in Biomedical Physics & Engineering Express, IOP Publishing, CC BY 4.0):
+      - Linearity: R² = 0.999946
+      - Effective resolution: 0.0742 cmH2O
+      - Telemetry: 100% BLE 5.0 packet delivery at 100 sps
+      - Battery life: 10 hours of continuous operation on a 130 mAh LiPo battery
+  board: XIAO nRF52840 (XIAO BLE)
+  category:
+    en: Scientific Tools
+    zh: 科学工具
+  year: 2026
+  month: 11
+  release_date: 2026-11-23
+  author:
+    en: Ramon Eduardo Cortina et al.
+  author_type: IOPscience - IOP Publishing
+  link: https://iopscience.iop.org/article/10.1088/2057-1976/aebc93
+  homepage: featured
+  image: https://raw.githubusercontent.com/eduarcortina/CISTREC/main/Figure%203.png

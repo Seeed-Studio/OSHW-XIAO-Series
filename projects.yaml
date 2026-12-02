@@ -5648,3 +5648,24 @@ projects:
   link: https://iopscience.iop.org/article/10.1088/2057-1976/aebc93
   homepage: featured
   image: https://raw.githubusercontent.com/eduarcortina/CISTREC/main/Figure%203.png
+
+- name:
+    en: "Delta Inverter ESPHome Bridge with XIAO ESP32-S3"
+    zh: "基于 XIAO ESP32-S3 的 Delta 逆变器 ESPHome 桥接器"
+  description:
+    en: "A XIAO ESP32-S3 running an ESPHome component reads live data from the Ford Home Integration System's Delta BDI inverter over Bluetooth LE and exposes it to Home Assistant. A 3D-printed outdoor enclosure houses the board with an external antenna."
+    zh: "XIAO ESP32-S3 运行 ESPHome 组件，通过低功耗蓝牙读取福特家庭供电系统中 Delta BDI 逆变器的实时数据，并接入 Home Assistant。开发板安装在配有外置天线的 3D 打印户外外壳中。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 12
+  release_date: 2026-12-01
+  author:
+    en: "Transport Evolved / Nikki Gordon-Bloomfield"
+    zh: "Transport Evolved / Nikki Gordon-Bloomfield"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=ySkrtjP01LM"
+  image: "https://i.ytimg.com/vi/ySkrtjP01LM/maxresdefault.jpg"
+  homepage: featured

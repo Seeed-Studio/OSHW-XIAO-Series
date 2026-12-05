@@ -5669,3 +5669,276 @@ projects:
   link: "https://www.youtube.com/watch?v=ySkrtjP01LM"
   image: "https://i.ytimg.com/vi/ySkrtjP01LM/maxresdefault.jpg"
   homepage: featured
+
+- name:
+    en: "RF IQ Scanner with XIAO ESP32-C5"
+    zh: "基于 XIAO ESP32-C5 的便携射频 IQ 扫描仪"
+  description:
+    en: "A XIAO ESP32-C5 and Round Display form a compact RF scanner based on esp-sdr. The board reads raw RF IQ data and the round screen presents the scan; the author also supplies firmware, a desktop app and a 3D-printable enclosure."
+    zh: "XIAO ESP32-C5 搭配 Round Display 构成基于 esp-sdr 的便携射频扫描仪。开发板读取原始射频 IQ 数据并在圆屏显示扫描结果，作者还提供固件、桌面应用及 3D 打印外壳。"
+  board: "XIAO ESP32-C5"
+  category:
+    en: "Scientific Tools"
+    zh: "科学工具"
+  year: 2026
+  month: 11
+  release_date: 2026-11-25
+  author:
+    en: "Atul Chen"
+    zh: "Atul Chen"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/atulchen/built-a-sleek-budget-rf-iq-scanner-865823"
+  image: "https://hackster.imgix.net/uploads/attachments/2030421/_vnlTxwQa8R.blob?auto=compress&w=1600&h=1200&fit=min&fm=jpg"
+  homepage: featured
+
+- name:
+    en: "Portable CAN Analyzer with XIAO STM32C5"
+    zh: "基于 XIAO STM32C5 的便携 CAN 总线分析仪"
+  description:
+    en: "A XIAO STM32C5 monitors CAN bus traffic, shows received frames on a 0.95-inch AMOLED screen and records frames to onboard flash. The open-source analyzer offers an adjustable listening rate and a 3D-printable enclosure for embedded and vehicle debugging."
+    zh: "XIAO STM32C5 监听 CAN 总线，在 0.95 英寸 AMOLED 屏上显示接收帧，并将帧记录到板载闪存。这个开源分析仪支持调整监听速率，配有 3D 打印外壳，可用于嵌入式及车辆 CAN 调试。"
+  board: "XIAO STM32C5"
+  category:
+    en: "Scientific Tools"
+    zh: "科学工具"
+  year: 2026
+  month: 11
+  release_date: 2026-11-30
+  author:
+    en: "Zeller"
+    zh: "Zeller"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/Zeller/portable-can-analyzer-built-with-seeed-xiao-stm32c5-18d6b4"
+  image: "https://hackster.imgix.net/uploads/attachments/2031854/_lcmImJrFf9.blob?auto=compress%2Cformat&w=900&h=675&fit=min"
+  homepage: featured
+
+- name:
+    en: "Spellbound Sweets: A Gesture-Guarded Candy Bowl"
+    zh: "手势解咒糖果碗：XIAO RP2350 驱动的万圣节互动装置"
+  description:
+    en: "A mini PC uses two webcams to track hands and moves a candy bowl along a reused printer axis until a gesture releases it. A XIAO RP2350 receives mood commands over USB and drives the creature's LED eyes, mouth and illuminated spell hand."
+    zh: "迷你电脑通过双摄像头追踪手部，驱动旧打印机导轨上的糖果碗躲避取糖动作，识别指定手势后才放行。XIAO RP2350 通过 USB 接收情绪指令，控制怪物的 LED 眼睛、嘴巴和手势提示灯。"
+  board: "XIAO RP2350"
+  category:
+    en: "Gaming"
+    zh: "游戏"
+  year: 2026
+  month: 11
+  release_date: 2026-11-07
+  author:
+    en: "Rahul Jeyaraj"
+    zh: "Rahul Jeyaraj"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/rahul-jeyaraj/spellbound-sweets-cast-a-spell-or-the-bowl-gets-snatched-c9a3d6"
+  image: "https://hackster.imgix.net/uploads/attachments/2018263/_vL3FE9PBDR.blob?auto=compress&w=1600&h=1200&fit=min&fm=jpg"
+  homepage: featured
+
+- name:
+    en: "Neurona: An AI Desk Robot with XIAO ESP32-S3"
+    zh: "Neurona：基于 XIAO ESP32-S3 的 AI 桌面机器人原型"
+  description:
+    en: "A XIAO ESP32-S3 controls animated eyes and pan-tilt servos in a 3D-printed desk robot, communicating over Wi-Fi with a Python backend using Whisper.cpp and the DeepSeek API. The prototype recognizes speech and displays AI replies in a terminal; spoken output and a camera are planned, not implemented."
+    zh: "XIAO ESP32-S3 控制 3D 打印桌面机器人的动态眼睛与云台舵机，通过 Wi-Fi 连接采用 Whisper.cpp 和 DeepSeek API 的 Python 后端。原型可识别语音，AI 回复目前显示在终端；语音播放和摄像头仍属后续计划。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 11
+  release_date: 2026-11-07
+  author:
+    en: "Neurona (@neu_rona)"
+    zh: "Neurona (@neu_rona)"
+  author_type: "Instagram"
+  link: "https://www.instagram.com/reels/DfdAkTPtL7K/"
+  image: "https://raw.githubusercontent.com/evatan0720-coder/OSHW-XIAO-Series/add-13-homepage-candidates-20261204/images/community/2026-12-04/neurona-desk-robot.jpg"
+  homepage: featured
+
+- name:
+    en: "XIAO ESP32-C5 Thread Border Router for Home Assistant"
+    zh: "用 XIAO ESP32-C5 搭建 Home Assistant Thread 边界路由器"
+  description:
+    en: "A XIAO ESP32-C5 hosts an OpenThread Border Router for a Home Assistant Matter-over-Thread test setup. The tutorial compares C5 and C6 boards, reviews the firmware configuration and build, and integrates Matter devices with a separate ESPHome/LVGL touchscreen test rig."
+    zh: "XIAO ESP32-C5 在 Home Assistant 的 Matter over Thread 测试系统中运行 OpenThread 边界路由器。教程对比 C5 与 C6，讲解固件配置和编译，并将 Matter 设备与独立的 ESPHome/LVGL 触摸屏测试装置集成。"
+  board: "XIAO ESP32-C5"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 11
+  release_date: 2026-11-25
+  author:
+    en: "Applying Microcontroller Solutions"
+    zh: "Applying Microcontroller Solutions"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=3VmVh_9YP9Y"
+  image: "https://i.ytimg.com/vi/3VmVh_9YP9Y/maxresdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "Battery-Powered Thread Candle with XIAO nRF52840"
+    zh: "基于 XIAO nRF52840 的电池供电 Thread 智能烛灯"
+  description:
+    en: "A XIAO nRF52840 drives an RGB LED as a rechargeable tea light controlled through Home Assistant over Thread with ESPHome. Its 3D-printed housing includes magnetic pogo-pin charging, and the firmware supports color, brightness and a candle-flicker effect."
+    zh: "XIAO nRF52840 驱动 RGB LED，构成通过 ESPHome 和 Thread 接入 Home Assistant 的充电式小烛灯。3D 打印外壳配有磁吸弹簧针充电接口，固件支持颜色、亮度及烛光闪烁效果。"
+  board: "XIAO nRF52840 (XIAO BLE)"
+  category:
+    en: "LED Lighting"
+    zh: "LED 灯光"
+  year: 2026
+  month: 11
+  release_date: 2026-11-19
+  author:
+    en: "Carsten's world"
+    zh: "Carsten's world"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=N8XAjKxaSRA"
+  image: "https://i.ytimg.com/vi/N8XAjKxaSRA/maxresdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "OpenDisplay E-Paper Dashboard with XIAO EN04"
+    zh: "基于 XIAO EN04 与 OpenDisplay 的电池供电墨水屏看板"
+  description:
+    en: "The XIAO EN04 ePaper board, powered by an integrated XIAO nRF52840 Plus, drives a 4.2-inch monochrome display in a battery-powered 3D-printed enclosure. OpenDisplay connects the build to Home Assistant for a low-power information and weather dashboard."
+    zh: "内置 XIAO nRF52840 Plus 的 EN04 墨水屏驱动板连接 4.2 英寸单色屏，安装在电池供电的 3D 打印外壳中。作品通过 OpenDisplay 接入 Home Assistant，呈现低功耗信息与天气看板。"
+  board: "XIAO nRF52840 Plus"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 10
+  release_date: 2026-10-29
+  author:
+    en: "Carsten's world"
+    zh: "Carsten's world"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=klyps9eE2mQ"
+  image: "https://i.ytimg.com/vi/klyps9eE2mQ/maxresdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "DeskBuddy: A Touch-Controlled XIAO ESP32-C3 Desk Robot"
+    zh: "DeskBuddy：基于 XIAO ESP32-C3 的触摸交互桌面机器人"
+  description:
+    en: "A XIAO ESP32-C3 controls animated OLED eyes, an RGB LED ring, a capacitive touch input and a buzzer in a breadboard desk robot. A browser dashboard over Wi-Fi provides controls, while the build also displays clock, weather and focus-timer information."
+    zh: "XIAO ESP32-C3 在面包板桌面机器人中控制 OLED 动态眼睛、RGB 灯环、电容触摸输入和蜂鸣器。作品提供通过 Wi-Fi 访问的浏览器控制面板，还可显示时钟、天气和专注计时信息。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 10
+  release_date: 2026-10-13
+  author:
+    en: "T R X — TechnoRobo X"
+    zh: "T R X — TechnoRobo X"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=4eB-Sj1Lqx8"
+  image: "https://i.ytimg.com/vi/4eB-Sj1Lqx8/maxresdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "Smart Crypto Keychain with XIAO ESP32-C3"
+    zh: "基于 XIAO ESP32-C3 的加密货币行情钥匙扣"
+  description:
+    en: "A XIAO ESP32-C3 retrieves cryptocurrency prices over Wi-Fi and shows them alongside time and date on a 1.3-inch I2C OLED. A rechargeable LiPo battery and a 3D-printed enclosure turn the build into a portable keychain."
+    zh: "XIAO ESP32-C3 通过 Wi-Fi 获取加密货币价格，并在 1.3 英寸 I2C OLED 上显示行情、时间和日期。作品配有可充电锂电池及 3D 打印外壳，制成便携钥匙扣。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "Wearables"
+    zh: "可穿戴"
+  year: 2026
+  month: 10
+  release_date: 2026-10-10
+  author:
+    en: "Cheetah DIY"
+    zh: "Cheetah DIY"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=xrmtX9KwOGk"
+  image: "https://i.ytimg.com/vi/xrmtX9KwOGk/maxresdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "A Transforming Desk Robot and RC Car with XIAO ESP32-C3"
+    zh: "可变形遥控小车的 XIAO ESP32-C3 桌面机器人"
+  description:
+    en: "A XIAO ESP32-C3 powers a desk companion that transforms into a remote-controlled car. The author combines N20 motors, a 1.3-inch OLED and custom 3D-printed parts, sharing the enclosure models and code for the build."
+    zh: "XIAO ESP32-C3 构成可变形为遥控小车的桌面伙伴。作者将 N20 电机、1.3 英寸 OLED 与定制 3D 打印结构结合，并提供外壳模型和代码。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 10
+  release_date: 2026-10-04
+  author:
+    en: "The Wrench"
+    zh: "The Wrench"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=6P-Slml957k"
+  image: "https://i.ytimg.com/vi/6P-Slml957k/maxresdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "KiwisIoT Wearable Temperature Monitor with XIAO ESP32-C3"
+    zh: "基于 XIAO ESP32-C3 与 KiwisIoT 的腕戴温度监测原型"
+  description:
+    en: "A XIAO ESP32-C3 reads a MAX30205 temperature sensor over I2C and sends readings and a threshold flag through Wi-Fi/MQTT to a KiwisIoT browser dashboard. A LiPo battery and wristband make this an experimental wearable monitor, not a validated medical device."
+    zh: "XIAO ESP32-C3 通过 I2C 读取 MAX30205 温度传感器，再经 Wi-Fi/MQTT 将读数及阈值状态发送到 KiwisIoT 浏览器看板。锂电池和腕带构成可穿戴实验原型，并非经过验证的医疗设备。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "Healthcare"
+    zh: "健康护理"
+  year: 2026
+  month: 11
+  release_date: 2026-11-19
+  author:
+    en: "kggopi666"
+    zh: "kggopi666"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/kggopi666/iot-based-wearable-temperature-monitoring-using-kiwisiot-58a86d"
+  image: "https://hackster.imgix.net/uploads/attachments/2022591/_RXCxxe8mu4.blob?auto=compress&w=1600&h=1200&fit=min&fm=jpg"
+  homepage: featured
+
+- name:
+    en: "Home Assistant Escape-Room Puzzles with XIAO ESP32-S3 Sense"
+    zh: "用 XIAO ESP32-S3 Sense 将密室解谜装置接入 Home Assistant"
+  description:
+    en: "The author's XIAO ESP32-S3 Sense build uses the esp32_escaperoom library and MQTT discovery to expose puzzle states, countdowns and controls in Home Assistant. I2C peripherals extend the puzzle hardware, allowing the room dashboard to monitor and reset games without replacing their local state machines."
+    zh: "作者以 XIAO ESP32-S3 Sense 搭配 esp32_escaperoom 库，通过 MQTT 自动发现将解谜状态、倒计时及控制项接入 Home Assistant。I2C 外设扩展解谜硬件，房间看板可监控和重置游戏，同时保留装置本地状态机。"
+  board: "XIAO ESP32-S3 Sense"
+  category:
+    en: "Gaming"
+    zh: "游戏"
+  year: 2026
+  month: 10
+  release_date: 2026-10-11
+  author:
+    en: "Djair Guilherme"
+    zh: "Djair Guilherme"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/nicolaudosbrinquedos/turn-every-escape-room-puzzle-into-a-home-assistant-device-f3c456"
+  image: "https://hackster.imgix.net/uploads/attachments/2009817/_6KY1vfzlwY.blob?auto=compress&w=1600&h=1200&fit=min&fm=jpg"
+  homepage: featured
+
+- name:
+    en: "A 5 GHz Home Assistant Camera with XIAO ESP32-C5"
+    zh: "用 XIAO ESP32-C5 与 reTerminal D1001 构建 5 GHz 家居摄像头"
+  description:
+    en: "A reTerminal D1001 handles its camera and touchscreen on ESP32-P4, sending JPEG frames over UART to a XIAO ESP32-C5. The C5 runs ESPHome over 5 GHz Wi-Fi and exposes the camera stream and radio diagnostics to Home Assistant in this workbench prototype."
+    zh: "reTerminal D1001 的 ESP32-P4 处理摄像头与触摸屏，并通过 UART 将 JPEG 帧传给 XIAO ESP32-C5。C5 在 5 GHz Wi-Fi 上运行 ESPHome，将视频流和无线诊断数据接入 Home Assistant；作品仍是工作台原型。"
+  board: "XIAO ESP32-C5"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 12
+  release_date: 2026-12-02
+  author:
+    en: "Mengdu"
+    zh: "Mengdu"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/limengdu0117/5-ghz-home-assistant-camera-prototype-with-esp32-p4-and-c5-6dbb00"
+  image: "https://hackster.imgix.net/uploads/attachments/2033111/123_Fd7ooA1PQL.gif?auto=format%2Ccompress&gifq=35&w=1600&h=1200&fit=min&fm=jpg"
+  homepage: featured

@@ -5944,6 +5944,216 @@ projects:
   homepage: featured
 
 - name:
+    en: "MacroDuck: A Head-Tap PC Macro Controller"
+    zh: "MacroDuck：拍头触发电脑快捷操作的桌面小鸭"
+  description:
+    en: "A XIAO ESP32-C3 reads a switch under a 3D-printed duck head and sends single, double and long-press gestures to a Windows companion app. The app maps gestures to shortcuts according to the active application, with optional quack feedback."
+    zh: "XIAO ESP32-C3 读取 3D 打印小鸭头部下方的开关，将单击、双击和长按手势传给 Windows 配套程序。程序根据当前应用触发对应快捷操作，并可播放鸭叫反馈。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 11
+  release_date: 2026-11-17
+  author:
+    en: "Makestreme"
+    zh: "Makestreme"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/makestreme/macroduck-smack-him-to-control-your-pc-de37e7"
+  image: "https://hackster.imgix.net/uploads/attachments/2021359/_XrwSt3pMWY.blob?auto=compress&w=1600&h=1200&fit=min&fm=jpg"
+  homepage: featured
+
+- name:
+    en: "AirSwing: A Bluetooth Air Mouse with a Five-Way Joystick"
+    zh: "AirSwing：带五向摇杆的蓝牙空中鼠标"
+  description:
+    en: "A XIAO ESP32-C3 converts BNO055 motion readings into Bluetooth LE mouse movements. A five-way joystick supplies clicks and scrolling, while a MAX17048 monitors the rechargeable 500 mAh battery in a compact 3D-printed enclosure."
+    zh: "XIAO ESP32-C3 将 BNO055 的动作读数转换为蓝牙鼠标移动，五向摇杆负责点击与滚动。MAX17048 监测可充电的 500 mAh 电池，整套电路收纳在小巧的 3D 打印外壳中。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 12
+  release_date: 2026-12-01
+  author:
+    en: "Rithin K"
+    zh: "Rithin K"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/maxpower463260/airswing-a-tiny-bluetooth-air-mouse-with-a-5-way-joystick-6aef31"
+  image: "https://hackster.imgix.net/uploads/attachments/2032345/_rAdRONG6gh.blob?auto=compress%2Cformat&w=900&h=675&fit=min"
+  homepage: featured
+
+- name:
+    en: "Xiaophone: An Internet-Radio Gramophone with Spinning Album Art"
+    zh: "Xiaophone：让专辑封面旋转的迷你网络收音留声机"
+  description:
+    en: "A XIAO ESP32-S3 Plus streams internet radio, retrieves album artwork and animates it as a spinning record on a 1.28-inch round display. I2S audio drives a speaker inside the 3D-printed gramophone; the author also documents AirPlay and USB speaker modes."
+    zh: "XIAO ESP32-S3 Plus 播放网络电台、检索专辑封面，并在 1.28 英寸圆屏上将封面绘制成旋转唱片。I2S 音频驱动 3D 打印留声机内的扬声器，作者还提供 AirPlay 与 USB 扬声器模式的实现说明。"
+  board: "XIAO ESP32-S3 Plus"
+  category:
+    en: "Others"
+    zh: "其他"
+  year: 2026
+  month: 11
+  release_date: 2026-11-27
+  author:
+    en: "Abhinav Krishna"
+    zh: "Abhinav Krishna"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/abhinav123krish/xiaophone-a-tiny-gramophone-that-spins-the-album-cover-75d7a0"
+  image: "https://hackster.imgix.net/uploads/attachments/2031178/_dxKEOZxkQF.blob?auto=compress&w=1600&h=1200&fit=min&fm=jpg"
+  homepage: featured
+
+- name:
+    en: "Stranger Things Alphabet Lights with XIAO ESP32-S3"
+    zh: "用 XIAO ESP32-S3 制作《怪奇物语》字母灯"
+  description:
+    en: "A XIAO ESP32-S3 controls 52 WS2812B LEDs arranged behind 26 letters. Its local Wi-Fi web page lets a phone illuminate letters, send a message as a light sequence or run a scanning-light effect without an internet connection."
+    zh: "XIAO ESP32-S3 控制 26 个字母后方的 52 颗 WS2812B LED。手机连接开发板的本地 Wi-Fi 网页后，可点亮字母、以灯光序列发送文字，或运行扫描灯效，无需联网。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "LED Lighting"
+    zh: "LED 灯光"
+  year: 2026
+  month: 10
+  release_date: 2026-10-31
+  author:
+    en: "MyEmbeddedStuff"
+    zh: "MyEmbeddedStuff"
+  author_type: "Other"
+  link: "https://myembeddedstuff.com/stranger-things-lights-esp32-s3"
+  image: "https://myembeddedstuff.com/wp-content/uploads/2026/10/StrangerThingLightsResult2.jpg"
+  homepage: featured
+
+- name:
+    en: "Baby WALL-E: A Sensor-Rich XIAO ESP32-S3 Sense Desk Robot"
+    zh: "Baby WALL-E：基于 XIAO ESP32-S3 Sense 的多传感器桌面机器人"
+  description:
+    en: "A XIAO ESP32-S3 Sense coordinates two animated LCD eyes, camera and microphone, distance and motion sensors, servos and tracks in a 3D-printed Baby WALL-E body. The author documents obstacle reflexes and a web dashboard; this prototype currently uses a bench power cord, with an internal battery still planned."
+    zh: "XIAO ESP32-S3 Sense 在 3D 打印 Baby WALL-E 机身中协调双 LCD 动态眼睛、摄像头、麦克风、测距和运动传感器、舵机及履带。作者提供避障反应和网页控制面板的实现说明；原型目前仍由桌面电源线供电，内置电池尚待安装。"
+  board: "XIAO ESP32-S3 Sense"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 11
+  release_date: 2026-11-09
+  author:
+    en: "Wolf_XP"
+    zh: "Wolf_XP"
+  author_type: "Instructables"
+  link: "https://www.instructables.com/Why-Pay-400-for-Anki-Vector-I-Built-a-Living-AI-Ba/"
+  image: "https://content.instructables.com/F5R/7F8O/MW8PDNXC/F5R7F8OMW8PDNXC.jpg?auto=webp&frame=1"
+  homepage: featured
+
+- name:
+    en: "EasyRC: An Open-Source XIAO ESP32-C3 RC Car Platform"
+    zh: "EasyRC：基于 XIAO ESP32-C3 的开源遥控车平台"
+  description:
+    en: "XIAO ESP32-C3 boards in the handheld transmitter and vehicle exchange joystick commands over ESP-NOW. The open-source platform includes custom PCBs, a brushed-motor driver and 3D-printable car and remote-control parts."
+    zh: "手持发射器与车端各使用一块 XIAO ESP32-C3，通过 ESP-NOW 传输摇杆控制指令。这个开源平台提供定制 PCB、有刷电机驱动电路以及遥控车和遥控器的 3D 打印结构文件。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 10
+  release_date: 2026-10-11
+  author:
+    en: "TRDB"
+    zh: "TRDB"
+  author_type: "Instructables"
+  link: "https://www.instructables.com/EasyRC-Open-source-RC-Platform"
+  image: "https://content.instructables.com/F1F/VZVF/MULLVBTS/F1FVZVFMULLVBTS.jpg?auto=webp&frame=1&width=2100"
+  homepage: featured
+
+- name:
+    en: "PocketBeep: An ESP-NOW Morse-Code Transceiver"
+    zh: "PocketBeep：基于 ESP-NOW 的便携摩斯电码收发器"
+  description:
+    en: "A XIAO ESP32-C3 sends Morse pulse timings over ESP-NOW in a battery-powered handheld with buttons, a TFT screen and a buzzer. The firmware supports manual sending, text-to-Morse translation, adjustable timing and an inbox for received messages."
+    zh: "XIAO ESP32-C3 通过 ESP-NOW 发送摩斯电脉冲时序，配合按键、TFT 屏幕、蜂鸣器和电池构成便携收发器。固件支持手动发报、文字转摩斯电码、时序调整及接收消息收件箱。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "Telecommunication"
+    zh: "通信"
+  year: 2026
+  month: 11
+  release_date: 2026-11-16
+  author:
+    en: "Kiteretsu"
+    zh: "Kiteretsu"
+  author_type: "Instructables"
+  link: "https://www.instructables.com/PocketBeep-a-Cute-ESP32-Morse-Code-Transceiver/"
+  image: "https://content.instructables.com/F8P/MWU1/MWV4ZTZG/F8PMWU1MWV4ZTZG.png?auto=webp&frame=1"
+  homepage: featured
+
+- name:
+    en: "A Live UK Electricity-Mix LED Display"
+    zh: "实时显示英国发电结构的 LED 灯环"
+  description:
+    en: "A XIAO ESP32-C3 running MicroPython fetches Great Britain electricity-generation data every five minutes and displays the mix on a 12-LED RGB ring. A phone-accessible setup page configures Wi-Fi and ring orientation in the 3D-printed enclosure."
+    zh: "运行 MicroPython 的 XIAO ESP32-C3 每五分钟获取英国发电数据，并用 12 颗 RGB LED 灯环呈现发电来源占比。手机可通过设置网页配置 Wi-Fi 和灯环朝向，适配 3D 打印外壳的不同摆放方式。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 10
+  release_date: 2026-10-25
+  author:
+    en: "BrainJar"
+    zh: "BrainJar"
+  author_type: "Instructables"
+  link: "https://www.instructables.com/UK-National-Grid-Display/"
+  image: "https://content.instructables.com/FL5/WZYV/MVRCRXM0/FL5WZYVMVRCRXM0.png?auto=webp&frame=1"
+  homepage: featured
+
+- name:
+    en: "InkQuest: A Gemini-Powered E-Paper Text Adventure"
+    zh: "InkQuest：由 Gemini 生成剧情的墨水屏文字冒险机"
+  description:
+    en: "A XIAO ESP32-C3 sends the player’s rotary-encoder choice and recent story history to the Gemini API, then renders the next scene and four options on an e-paper display. A NeoPixel reflects the story atmosphere, and inactivity triggers deep sleep in the battery-powered handheld."
+    zh: "XIAO ESP32-C3 将旋钮选择和近期剧情发送给 Gemini API，再在墨水屏上显示下一段故事及四个选项。NeoPixel 灯光随故事氛围变化，电池供电的掌机在闲置后进入深度睡眠。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "Gaming"
+    zh: "游戏"
+  year: 2026
+  month: 10
+  release_date: 2026-10-25
+  author:
+    en: "Jeremy Ngai Sew Poh"
+    zh: "Jeremy Ngai Sew Poh"
+  author_type: "Instructables"
+  link: "https://www.instructables.com/InkQuest-Interactive-Text-Adventure-Game-Using-E-P/"
+  image: "https://content.instructables.com/FPZ/X8DH/MVK58WTM/FPZX8DHMVK58WTM.jpg?auto=webp&frame=1"
+  homepage: featured
+
+- name:
+    en: "Open City: A 2.5D Action Game on XIAO ESP32-S3 Sense"
+    zh: "Open City：运行在 XIAO ESP32-S3 Sense 掌机上的 2.5D 城市动作游戏"
+  description:
+    en: "A XIAO ESP32-S3 Sense runs an original 2.5D city action game on an ILI9341 handheld with a stick and buttons. The author demonstrates walking, driving and police chases on hardware; the project also includes a PC emulator and optional microSD city loading, with device tuning still ongoing."
+    zh: "XIAO ESP32-S3 Sense 搭配 ILI9341 屏幕、摇杆和按键运行原创 2.5D 城市动作游戏。作者已在实机演示步行、驾驶和警察追逐；项目还提供 PC 模拟器及可选的 microSD 城市加载，实机调优仍在继续。"
+  board: "XIAO ESP32-S3 Sense"
+  category:
+    en: "Gaming"
+    zh: "游戏"
+  year: 2026
+  month: 11
+  release_date: 2026-11-26
+  author:
+    en: "davidmonterocrespo24"
+    zh: "davidmonterocrespo24"
+  author_type: "GitHub"
+  link: "https://github.com/davidmonterocrespo24/esp32s3-open-city"
+  image: "https://raw.githubusercontent.com/davidmonterocrespo24/esp32s3-open-city/main/docs/img/drive.png"
+  homepage: featured
+
+- name:
     en: S100-Mini Christmas Tree
   description:
     en: |-

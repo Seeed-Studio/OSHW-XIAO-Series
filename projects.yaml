@@ -6152,3 +6152,24 @@ projects:
   link: "https://github.com/davidmonterocrespo24/esp32s3-open-city"
   image: "https://raw.githubusercontent.com/davidmonterocrespo24/esp32s3-open-city/main/docs/img/drive.png"
   homepage: featured
+
+- name:
+    en: S100-Mini Christmas Tree
+  description:
+    en: |-
+      Development platform for your desk that looks like a motor inverter (drive) and includes drive like IEC61131-3 Structured Text programming. Built and tested on the RP2040 it is compatible with RP2350. The project will includes designs for a Christmas Tree accessory with addressable LEDs.
+
+      The real power is up to you writing either custom micropython firmware or ironPlc structured text user programs.
+  board: XIAO RP2040, XIAO RP2350
+  category:
+    en: LED Lighting
+    zh: LED 灯光
+  year: 2026
+  month: 12
+  release_date: 2026-12-01
+  author:
+    en: Luke Orehawa
+  author_type: GitHub
+  link: https://github.com/lukeore/s100-mini
+  homepage: review
+  image: https://raw.githubusercontent.com/lukeore/s100-mini/main/doc/manual/img/assembly_night.jpg

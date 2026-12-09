@@ -6175,6 +6175,111 @@ projects:
   image: https://raw.githubusercontent.com/lukeore/s100-mini/main/doc/manual/img/assembly_night.jpg
 
 - name:
+    en: "45 µA ESPHome over Thread on XIAO nRF52840 Sense"
+    zh: "XIAO nRF52840 Sense 上的 45 微安 ESPHome Thread 固件"
+  description:
+    en: "A XIAO nRF52840 Sense runs ESPHome as a Thread sleepy end device with one-second polling and OTA updates. Disabling USB and MCUboot serial reduces the author’s measured average idle current to about 45 µA while keeping the Home Assistant API available."
+    zh: "XIAO nRF52840 Sense 以 Thread 休眠终端运行 ESPHome，每秒轮询父节点并支持 OTA 更新。关闭 USB 与 MCUboot 串口后，作者测得平均空闲电流约 45 微安，同时保留 Home Assistant API 连接。"
+  board: "XIAO nRF52840 Sense (XIAO BLE Sense)"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 12
+  release_date: 2026-12-07
+  author:
+    en: "LocalizedTech"
+    zh: "LocalizedTech"
+  author_type: "Reddit"
+  link: "https://www.reddit.com/r/Esphome/comments/1yfc67p/45%C2%B5a_running_esphome_over_thread_on_xiao_nrf52840/"
+  image: "https://i.redd.it/4cx9n1bxt66i1.png"
+  homepage: featured
+
+- name:
+    en: "DeepRoot: Matter over Thread Firmware for the XIAO Soil Sensor"
+    zh: "DeepRoot：让 XIAO 土壤传感器接入 Matter over Thread"
+  description:
+    en: "DeepRoot replaces the XIAO Soil Moisture Sensor’s Wi-Fi firmware with Matter over Thread on its built-in ESP32-C6. It reports soil moisture and battery status, supports button calibration and Matter OTA, and estimates about three months from one AA; testing has so far used Home Assistant and uncertified Matter test credentials."
+    zh: "DeepRoot 为内置 ESP32-C6 的 XIAO 土壤湿度传感器更换 Matter over Thread 固件，报告土壤湿度和电量，支持按键校准与 Matter OTA。作者估算一节 AA 电池约可使用三个月；目前仅在 Home Assistant 中测试，仍使用未认证的 Matter 测试凭据。"
+  board: "XIAO ESP32-C6"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 12
+  release_date: 2026-12-04
+  author:
+    en: "catherpiler"
+    zh: "catherpiler"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/catherpiler/deeproot-3-months-on-one-aa-with-matter-over-thread-1a16bb"
+  image: "https://raw.githubusercontent.com/MacDumi/DeepRoot/master/images/home_assistant.png"
+  homepage: featured
+
+- name:
+    en: "XIAO USB-to-I2C Bridge with a Browser Register GUI"
+    zh: "用浏览器读写寄存器的 XIAO USB 转 I2C 桥"
+  description:
+    en: "A shared firmware turns a XIAO RP2040, RP2350 or ESP32-S3 into a native-USB I2C bridge. With a XIAO Expansion Board and BMP280, the UXB-300 browser GUI reads and writes registers and displays temperature and pressure; the author documents these as alternative boards, not three required controllers."
+    zh: "同一套固件可将 XIAO RP2040、RP2350 或 ESP32-S3 转为原生 USB 的 I2C 桥。配合 XIAO 扩展板和 BMP280，UXB-300 浏览器界面可读写寄存器、显示温度与气压；三种 XIAO 是可选板型，并非必须同时使用。"
+  board: "XIAO RP2040, XIAO RP2350, XIAO ESP32-S3"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 12
+  release_date: 2026-12-03
+  author:
+    en: "lightwoheat"
+    zh: "lightwoheat"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/lightwoheat/xiao-qt-py-webbrowser-your-own-i2c-dongle-326f44"
+  image: "https://hackster.imgix.net/uploads/attachments/2033117/_9e3F88T80A.blob?auto=compress&fit=min&w=900"
+  homepage: featured
+
+- name:
+    en: "KALCARD: A XIAO-Compatible Wardriving Business Card"
+    zh: "KALCARD：兼容多款 XIAO 的无线网络记录名片"
+  description:
+    en: "KALCARD is a business-card carrier for a choice of XIAO ESP32-C5, ESP32-C6 or ESP32-S3, with connections for an OLED, GPS, microSD and button. It runs Hamspiced’s Piglet firmware for Wi-Fi discovery and GPS-tagged logs; supported radio features depend on the selected module and firmware."
+    zh: "KALCARD 是名片大小的载板，可选用 XIAO ESP32-C5、ESP32-C6 或 ESP32-S3，连接 OLED、GPS、microSD 与按键。它运行 Hamspiced 的 Piglet 固件，用于发现 Wi-Fi 网络并记录带 GPS 位置的日志；无线功能取决于所选模块与固件。"
+  board: "XIAO ESP32-C5, XIAO ESP32-C6, XIAO ESP32-S3"
+  category:
+    en: "Telecommunication"
+    zh: "通信"
+  year: 2026
+  month: 12
+  release_date: 2026-12-05
+  author:
+    en: "Khalil Alarqawi / Valleytech Custom Solutions"
+    zh: "Khalil Alarqawi / Valleytech Custom Solutions"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=c7MbdC3J7Cs"
+  image: "https://i.ytimg.com/vi/c7MbdC3J7Cs/maxresdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "Training a Small Language Model for XIAO ESP32-S3"
+    zh: "为 XIAO ESP32-S3 从零训练小型语言模型"
+  description:
+    en: "Marina explains training a 30-million-parameter language model from scratch on a Mac for the PocketGPT XIAO ESP32-S3 project. The guide covers data, tokenization, eight tested architectures and device-side response optimization; model training happens on the Mac, not on the microcontroller."
+    zh: "Marina 讲解如何在 Mac 上为 PocketGPT 的 XIAO ESP32-S3 从零训练三千万参数语言模型，介绍数据准备、分词、八种架构测试以及设备端回复优化。训练发生在 Mac 上，不是在微控制器上进行。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "AI Gadget"
+    zh: "AI Gadget"
+  year: 2026
+  month: 12
+  release_date: 2026-12-01
+  author:
+    en: "Marina"
+    zh: "Marina"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=mdeLR81hHNI&t=180s"
+  image: "https://i.ytimg.com/vi/mdeLR81hHNI/maxresdefault.jpg"
+  homepage: featured
+
+- name:
     en: AirScanner — Android BLE scanner with XIAO ESP32-C3
   description:
     en: AirScanner turns a Seeed Studio XIAO ESP32-C3 into a handheld Bluetooth Low Energy scanner for Android. The XIAO receives BLE advertisements and streams readings to the phone over USB OTG. Select a device to follow its live RSSI on a signal meter or scrolling graph as you move the external antenna. It’s designed for investigating nearby BLE signals and finding your own misplaced devices by comparing signal strength. The GitHub repository includes the Android APK, XIAO firmware, and setup instructions.

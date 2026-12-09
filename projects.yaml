@@ -6278,3 +6278,21 @@ projects:
   link: "https://www.youtube.com/watch?v=mdeLR81hHNI&t=180s"
   image: "https://i.ytimg.com/vi/mdeLR81hHNI/maxresdefault.jpg"
   homepage: featured
+
+- name:
+    en: AirScanner — Android BLE scanner with XIAO ESP32-C3
+  description:
+    en: AirScanner turns a Seeed Studio XIAO ESP32-C3 into a handheld Bluetooth Low Energy scanner for Android. The XIAO receives BLE advertisements and streams readings to the phone over USB OTG. Select a device to follow its live RSSI on a signal meter or scrolling graph as you move the external antenna. It’s designed for investigating nearby BLE signals and finding your own misplaced devices by comparing signal strength. The GitHub repository includes the Android APK, XIAO firmware, and setup instructions.
+  board: XIAO ESP32-C3
+  category:
+    en: Tools & Accessories
+    zh: 工具配件
+  year: 2026
+  month: 12
+  release_date: 2026-12-08
+  author:
+    en: AcidCookie (viruskrew)
+  author_type: GitHub
+  link: https://github.com/viruskrew/AirScanner
+  homepage: review
+  image: https://raw.githubusercontent.com/viruskrew/AirScanner/main/docs/images/airscanner-hero.jpg

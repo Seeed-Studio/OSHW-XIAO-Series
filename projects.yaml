@@ -6336,3 +6336,21 @@ projects:
   author_type: "Web"
   link: "https://pinscope.dev/guides/xiao-esp32-remote-access"
   homepage: catalog
+
+- name:
+    en: Remote Current Monitor
+  description:
+    en: It monitors a current up-to 3A and serves the results on a web page and/ logs the results to an SD card.  The logging configuration can be done on the web interface. the data can also be vsualised on the web interface.  The Xiao ESP32-S3 is used as the proccesor to interface with an INA219 via I2C.
+  board: XIAO ESP32-S3
+  category:
+    en: Tools & Accessories
+    zh: 工具配件
+  year: 2026
+  month: 5
+  release_date: 2026-05-04
+  author:
+    en: Phil Grant
+  author_type: GitHub
+  link: https://github.com/gadjet/Headless_Current_Logger_ESP32-S3_INA219
+  homepage: review
+  image: https://private-user-images.githubusercontent.com/1810366/588331614-3720b48a-3829-467f-88e3-72937fed1d01.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY5NDMxMzAsIm5iZiI6MTc5Njk0MjgzMCwicGF0aCI6Ii8xODEwMzY2LzU4ODMzMTYxNC0zNzIwYjQ4YS0zODI5LTQ2N2YtODhlMy03MjkzN2ZlZDFkMDEuanBnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIxMCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMTBUMjI0NzEwWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ODMzZGFhMTI4MmJlYjNhODc4NmQ2YWM4ODU0YzdiNDYxOTFjZmY3M2E3NmU4ZTVlNTkwMTA4NmY4YTM4NzY4ZCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGanBlZyJ9.chZwHVIO6moZF6R9ITQOCqD2PeFkxG_ikJIsgb4lLNU

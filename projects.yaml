@@ -6316,3 +6316,23 @@ projects:
   author_type: GitHub
   link: https://github.com/993752488-maker/wheel-balance-esp32s3
   homepage: review
+
+- name:
+    en: "Remote access, logs, and OTA updates for XIAO ESP32 with Pinscope"
+    zh: "通过 Pinscope 远程访问 XIAO ESP32、查看日志并进行 OTA 更新"
+  description:
+    en: "An Arduino example connects Wi-Fi-enabled XIAO ESP32 boards to Pinscope for remote web access, logs, temperature metrics, crash reports and firmware updates. Optional D2 LED and D1 button demonstrate remote control and crash reporting."
+    zh: "该 Arduino 示例让支持 Wi-Fi 的 XIAO ESP32 接入 Pinscope，远程访问板上网页、查看日志与温度指标、收集崩溃报告并更新固件；可选 D2 LED 和 D1 按钮用于演示远程控制与崩溃上报。"
+  board: "XIAO ESP32-C3, XIAO ESP32-C5, XIAO ESP32-C6, XIAO ESP32-S3"
+  category:
+    en: "LED Lighting"
+    zh: "LED 灯光"
+  year: 2026
+  month: 12
+  release_date: 2026-12-08
+  author:
+    en: "Pinscope"
+    zh: "Pinscope"
+  author_type: "Web"
+  link: "https://pinscope.dev/guides/xiao-esp32-remote-access"
+  homepage: catalog

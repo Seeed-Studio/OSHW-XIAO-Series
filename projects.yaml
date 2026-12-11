@@ -6336,3 +6336,33 @@ projects:
   author_type: "Web"
   link: "https://pinscope.dev/guides/xiao-esp32-remote-access"
   homepage: catalog
+
+- name:
+    en: "Raily Keyring P1: a DIY Bluetooth button for real-world introductions"
+  description:
+    en: |-
+      Raily Keyring P1 is a pocket-sized, 3D-printed wearable for people who want to meet someone nearby. Press the button to tell your paired iPhone you’re open to an introduction. The Raily Device app passes the press to your Raily agent; a connection is offered only when both people agree. The keyring itself does not scan for strangers or run the matching model.
+
+      The pre-soldered Seeed Studio XIAO nRF52840 Sense (SKU 102010469) is the P1’s main controller. It handles the button and Bluetooth Low Energy link to the phone. The build uses a SparkFun DA7280 haptic driver and actuator for tactile feedback, a LiPo battery, and a 3D-printed case. Assembly requires no soldering; flash the published firmware over USB-C.
+
+      Watch the 21-second build demo: https://dl.railyai.com/atlas/retail/p1-open-build-press-21s-web-20261112.mp4
+      3D-printable case (MakerWorld): https://makerworld.com/en/models/3380759-raily-keyring-p1-xiao-nrf52840-bluetooth-button
+      Case files and printable guide: https://github.com/railyai/raily-pin/tree/main/published/keyring
+      Seeed board and specs: https://www.seeedstudio.com/Seeed-XIAO-BLE-Sense-nRF52840-p-5253.html
+      Build guide and parts list: https://devices.raily.si/build/
+      Firmware and flashing tools: https://github.com/railyai/raily-pin
+
+      The published firmware and flashing tools are Apache-2.0; the case files and assembly guide are CC BY-NC-SA 4.0.
+  board: XIAO nRF52840 Sense (XIAO BLE Sense)
+  category:
+    en: Wearables
+    zh: 可穿戴
+  year: 2026
+  month: 9
+  release_date: 2026-09-30
+  author:
+    en: Raily Devices
+  author_type: Web
+  link: https://devices.raily.si/build/
+  homepage: review
+  image: https://devices.raily.si/assets/build/buy/box-cards.webp

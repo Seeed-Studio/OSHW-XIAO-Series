@@ -6366,3 +6366,24 @@ projects:
   link: https://devices.raily.si/build/
   homepage: review
   image: https://devices.raily.si/assets/build/buy/box-cards.webp
+
+- name:
+    en: "S.M.A.R.T Robot Tank: A Modular XIAO ESP32-S3 Teaching Project"
+    zh: "S.M.A.R.T 模块化机器人坦克：XIAO ESP32-S3 教学项目"
+  description:
+    en: "A mechatronics teaching project in which students build individual solderless, modular robot tanks with in-house 3D-printed parts. A Seeed Studio XIAO ESP32-S3 controls a motor driver and N20 motors, with a display module and student-built Blynk app for control. The author provides a twelve-lesson build series; a complete open-source release is announced as forthcoming."
+    zh: "一个机电一体化教学项目：学生用实验室内 3D 打印的部件，各自组装免焊接、模块化机器人坦克。Seeed Studio XIAO ESP32-S3 配合电机驱动板和 N20 电机工作，搭载显示模块，并通过学生制作的 Blynk 应用控制。作者提供十二课制作教程，完整开源项目仍处于预告阶段。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 12
+  release_date: 2026-12-08
+  author:
+    en: "Ravi's Tech Lab"
+    zh: "Ravi's Tech Lab"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=O-zU94vDNbI"
+  image: "https://i.ytimg.com/vi/O-zU94vDNbI/maxresdefault.jpg"
+  homepage: featured

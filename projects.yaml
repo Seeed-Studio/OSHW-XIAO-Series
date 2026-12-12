@@ -6387,3 +6387,21 @@ projects:
   link: "https://www.youtube.com/watch?v=O-zU94vDNbI"
   image: "https://i.ytimg.com/vi/O-zU94vDNbI/maxresdefault.jpg"
   homepage: featured
+
+- name:
+    en: "ALPSTUGA ESPHome: fix the IKEA ALPSTUGA's temperature and add Wi-Fi with a XIAO ESP32-C3"
+  description:
+    en: "The IKEA ALPSTUGA air quality sensor reads about 1.7 °C too warm and has no setting to correct it. A Seeed Studio XIAO ESP32-C3 inside the case sits on the I²C bus between IKEA's MCU and the Sensirion SEN63C sensor. It reads PM1.0–PM10, CO₂, temperature and humidity from the requests IKEA's MCU already makes, without adding bus traffic, and sends them to Home Assistant through ESPHome. Between polls it writes a temperature offset you set in Home Assistant into the sensor, so the corrected value also shows on the ALPSTUGA's display and in IKEA's Matter over Thread values. IKEA's firmware keeps running. The repository includes the ESPHome config, a custom star_injector component, wiring photos and a guide to opening the case."
+  board: XIAO ESP32-C3
+  category:
+    en: Smart Home
+    zh: 智能家居
+  year: 2026
+  month: 12
+  release_date: 2026-12-12
+  author:
+    en: tuct
+  author_type: GitHub
+  link: https://github.com/tuct/alpstuga-esphome
+  homepage: review
+  image: https://raw.githubusercontent.com/tuct/alpstuga-esphome/main/images/alpstuga-xiao-overview.png

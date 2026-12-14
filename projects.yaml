@@ -6338,6 +6338,93 @@ projects:
   homepage: catalog
 
 - name:
+    en: "Raily Keyring P1: a DIY Bluetooth button for real-world introductions"
+  description:
+    en: |-
+      Raily Keyring P1 is a pocket-sized, 3D-printed wearable for people who want to meet someone nearby. Press the button to tell your paired iPhone you’re open to an introduction. The Raily Device app passes the press to your Raily agent; a connection is offered only when both people agree. The keyring itself does not scan for strangers or run the matching model.
+
+      The pre-soldered Seeed Studio XIAO nRF52840 Sense (SKU 102010469) is the P1’s main controller. It handles the button and Bluetooth Low Energy link to the phone. The build uses a SparkFun DA7280 haptic driver and actuator for tactile feedback, a LiPo battery, and a 3D-printed case. Assembly requires no soldering; flash the published firmware over USB-C.
+
+      Watch the 21-second build demo: https://dl.railyai.com/atlas/retail/p1-open-build-press-21s-web-20261112.mp4
+      3D-printable case (MakerWorld): https://makerworld.com/en/models/3380759-raily-keyring-p1-xiao-nrf52840-bluetooth-button
+      Case files and printable guide: https://github.com/railyai/raily-pin/tree/main/published/keyring
+      Seeed board and specs: https://www.seeedstudio.com/Seeed-XIAO-BLE-Sense-nRF52840-p-5253.html
+      Build guide and parts list: https://devices.raily.si/build/
+      Firmware and flashing tools: https://github.com/railyai/raily-pin
+
+      The published firmware and flashing tools are Apache-2.0; the case files and assembly guide are CC BY-NC-SA 4.0.
+  board: XIAO nRF52840 Sense (XIAO BLE Sense)
+  category:
+    en: Wearables
+    zh: 可穿戴
+  year: 2026
+  month: 9
+  release_date: 2026-09-30
+  author:
+    en: Raily Devices
+  author_type: Web
+  link: https://devices.raily.si/build/
+  homepage: review
+  image: https://devices.raily.si/assets/build/buy/box-cards.webp
+
+- name:
+    en: "S.M.A.R.T Robot Tank: A Modular XIAO ESP32-S3 Teaching Project"
+    zh: "S.M.A.R.T 模块化机器人坦克：XIAO ESP32-S3 教学项目"
+  description:
+    en: "A mechatronics teaching project in which students build individual solderless, modular robot tanks with in-house 3D-printed parts. A Seeed Studio XIAO ESP32-S3 controls a motor driver and N20 motors, with a display module and student-built Blynk app for control. The author provides a twelve-lesson build series; a complete open-source release is announced as forthcoming."
+    zh: "一个机电一体化教学项目：学生用实验室内 3D 打印的部件，各自组装免焊接、模块化机器人坦克。Seeed Studio XIAO ESP32-S3 配合电机驱动板和 N20 电机工作，搭载显示模块，并通过学生制作的 Blynk 应用控制。作者提供十二课制作教程，完整开源项目仍处于预告阶段。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 12
+  release_date: 2026-12-08
+  author:
+    en: "Ravi's Tech Lab"
+    zh: "Ravi's Tech Lab"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=O-zU94vDNbI"
+  image: "https://i.ytimg.com/vi/O-zU94vDNbI/maxresdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "Levoit ESPHome: local firmware for Levoit air purifiers and humidifiers"
+  description:
+    en: "Levoit ESPHome replaces the cloud-only VeSync firmware on Levoit air purifiers and humidifiers with ESPHome, so they run locally in Home Assistant. It speaks each model's reverse-engineered MCU UART protocol, so it runs on the original ESP module or on a Seeed Studio XIAO ESP32-C3 or ESP32-S3 wired in its place. Supported models include the Core 200S, 300S, 400S and 600S, Vital 100S and 200S, Vital Pet Pro, Everest Air, Sprout, Eleva 300X, OasisMist 450S, Superior 6000S and Classic 300S; several are tested on a XIAO ESP32-C3. The docs site has a flashing and wiring guide for each model, and the protocol is documented. An optional Home Assistant integration (levoit-esphome-ha) adds devices and groups purifiers by room."
+  board: XIAO ESP32-C3, XIAO ESP32-S3
+  category:
+    en: Smart Home
+    zh: 智能家居
+  year: 2025
+  month: 12
+  release_date: 2025-12-20
+  author:
+    en: tuct
+  author_type: GitHub
+  link: https://github.com/tuct/levoit
+  homepage: featured
+  image: https://raw.githubusercontent.com/tuct/levoit/main/docs/images/social-preview.png
+
+- name:
+    en: "ALPSTUGA ESPHome: fix the IKEA ALPSTUGA's temperature and add Wi-Fi with a XIAO ESP32-C3"
+  description:
+    en: "The IKEA ALPSTUGA air quality sensor reads about 1.7 °C too warm and has no setting to correct it. A Seeed Studio XIAO ESP32-C3 inside the case sits on the I²C bus between IKEA's MCU and the Sensirion SEN63C sensor. It reads PM1.0–PM10, CO₂, temperature and humidity from the requests IKEA's MCU already makes, without adding bus traffic, and sends them to Home Assistant through ESPHome. Between polls it writes a temperature offset you set in Home Assistant into the sensor, so the corrected value also shows on the ALPSTUGA's display and in IKEA's Matter over Thread values. IKEA's firmware keeps running. The repository includes the ESPHome config, a custom star_injector component, wiring photos and a guide to opening the case."
+  board: XIAO ESP32-C3
+  category:
+    en: Smart Home
+    zh: 智能家居
+  year: 2026
+  month: 12
+  release_date: 2026-12-12
+  author:
+    en: tuct
+  author_type: GitHub
+  link: https://github.com/tuct/alpstuga-esphome
+  homepage: featured
+  image: https://raw.githubusercontent.com/tuct/alpstuga-esphome/main/images/alpstuga-xiao-overview.png
+
+- name:
     en: Remote Current Monitor
   description:
     en: It monitors a current up-to 3A and serves the results on a web page and/ logs the results to an SD card.  The logging configuration can be done on the web interface. the data can also be vsualised on the web interface.  The Xiao ESP32-S3 is used as the proccesor to interface with an INA219 via I2C.
@@ -6352,5 +6439,5 @@ projects:
     en: Phil Grant
   author_type: GitHub
   link: https://github.com/gadjet/Headless_Current_Logger_ESP32-S3_INA219
-  homepage: review
-  image: https://private-user-images.githubusercontent.com/1810366/588331614-3720b48a-3829-467f-88e3-72937fed1d01.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTY5NDMxMzAsIm5iZiI6MTc5Njk0MjgzMCwicGF0aCI6Ii8xODEwMzY2LzU4ODMzMTYxNC0zNzIwYjQ4YS0zODI5LTQ2N2YtODhlMy03MjkzN2ZlZDFkMDEuanBnP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI2MTIxMCUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNjEyMTBUMjI0NzEwWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ODMzZGFhMTI4MmJlYjNhODc4NmQ2YWM4ODU0YzdiNDYxOTFjZmY3M2E3NmU4ZTVlNTkwMTA4NmY4YTM4NzY4ZCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmcmVzcG9uc2UtY29udGVudC10eXBlPWltYWdlJTJGanBlZyJ9.chZwHVIO6moZF6R9ITQOCqD2PeFkxG_ikJIsgb4lLNU
+  homepage: catalog
+  image: https://github.com/user-attachments/assets/3720b48a-3829-467f-88e3-72937fed1d01

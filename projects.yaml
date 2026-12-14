@@ -6389,6 +6389,24 @@ projects:
   homepage: featured
 
 - name:
+    en: "Levoit ESPHome: local firmware for Levoit air purifiers and humidifiers"
+  description:
+    en: "Levoit ESPHome replaces the cloud-only VeSync firmware on Levoit air purifiers and humidifiers with ESPHome, so they run locally in Home Assistant. It speaks each model's reverse-engineered MCU UART protocol, so it runs on the original ESP module or on a Seeed Studio XIAO ESP32-C3 or ESP32-S3 wired in its place. Supported models include the Core 200S, 300S, 400S and 600S, Vital 100S and 200S, Vital Pet Pro, Everest Air, Sprout, Eleva 300X, OasisMist 450S, Superior 6000S and Classic 300S; several are tested on a XIAO ESP32-C3. The docs site has a flashing and wiring guide for each model, and the protocol is documented. An optional Home Assistant integration (levoit-esphome-ha) adds devices and groups purifiers by room."
+  board: XIAO ESP32-C3, XIAO ESP32-S3
+  category:
+    en: Smart Home
+    zh: 智能家居
+  year: 2025
+  month: 12
+  release_date: 2025-12-20
+  author:
+    en: tuct
+  author_type: GitHub
+  link: https://github.com/tuct/levoit
+  homepage: featured
+  image: https://raw.githubusercontent.com/tuct/levoit/main/docs/images/social-preview.png
+
+- name:
     en: "ALPSTUGA ESPHome: fix the IKEA ALPSTUGA's temperature and add Wi-Fi with a XIAO ESP32-C3"
   description:
     en: "The IKEA ALPSTUGA air quality sensor reads about 1.7 °C too warm and has no setting to correct it. A Seeed Studio XIAO ESP32-C3 inside the case sits on the I²C bus between IKEA's MCU and the Sensirion SEN63C sensor. It reads PM1.0–PM10, CO₂, temperature and humidity from the requests IKEA's MCU already makes, without adding bus traffic, and sends them to Home Assistant through ESPHome. Between polls it writes a temperature offset you set in Home Assistant into the sensor, so the corrected value also shows on the ALPSTUGA's display and in IKEA's Matter over Thread values. IKEA's firmware keeps running. The repository includes the ESPHome config, a custom star_injector component, wiring photos and a guide to opening the case."
@@ -6403,5 +6421,5 @@ projects:
     en: tuct
   author_type: GitHub
   link: https://github.com/tuct/alpstuga-esphome
-  homepage: review
+  homepage: featured
   image: https://raw.githubusercontent.com/tuct/alpstuga-esphome/main/images/alpstuga-xiao-overview.png

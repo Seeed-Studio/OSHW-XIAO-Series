@@ -6423,3 +6423,21 @@ projects:
   link: https://github.com/tuct/alpstuga-esphome
   homepage: featured
   image: https://raw.githubusercontent.com/tuct/alpstuga-esphome/main/images/alpstuga-xiao-overview.png
+
+- name:
+    en: Remote Current Monitor
+  description:
+    en: It monitors a current up-to 3A and serves the results on a web page and/ logs the results to an SD card.  The logging configuration can be done on the web interface. the data can also be vsualised on the web interface.  The Xiao ESP32-S3 is used as the proccesor to interface with an INA219 via I2C.
+  board: XIAO ESP32-S3
+  category:
+    en: Tools & Accessories
+    zh: 工具配件
+  year: 2026
+  month: 5
+  release_date: 2026-05-04
+  author:
+    en: Phil Grant
+  author_type: GitHub
+  link: https://github.com/gadjet/Headless_Current_Logger_ESP32-S3_INA219
+  homepage: catalog
+  image: https://github.com/user-attachments/assets/3720b48a-3829-467f-88e3-72937fed1d01

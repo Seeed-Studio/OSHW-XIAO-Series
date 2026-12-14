@@ -6441,3 +6441,24 @@ projects:
   link: https://github.com/gadjet/Headless_Current_Logger_ESP32-S3_INA219
   homepage: catalog
   image: https://github.com/user-attachments/assets/3720b48a-3829-467f-88e3-72937fed1d01
+
+- name:
+    en: "Automatic Fan with XIAO SAMD21 Plus, a PIR Sensor, and a Relay"
+    zh: "用 XIAO SAMD21 Plus、人体感应传感器和继电器自动开启风扇"
+  description:
+    en: "A Seeed Studio XIAO SAMD21 Plus reads a Grove Mini PIR motion sensor and switches a mini fan through a Grove Relay when someone approaches. The video walks through the wiring and control logic."
+    zh: "Seeed Studio XIAO SAMD21 Plus 读取 Grove Mini PIR 人体感应传感器的信号，有人靠近时通过 Grove 继电器开启小风扇。视频逐步演示接线和控制逻辑。"
+  board: "XIAO SAMD21 Plus"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 12
+  release_date: 2026-12-12
+  author:
+    en: "Cómo Lo Hice Inventor"
+    zh: "Cómo Lo Hice Inventor"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=Gb95MM0E4hs"
+  image: "https://i.ytimg.com/vi/Gb95MM0E4hs/maxresdefault.jpg"
+  homepage: featured

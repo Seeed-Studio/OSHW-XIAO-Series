@@ -6387,3 +6387,21 @@ projects:
   link: "https://www.youtube.com/watch?v=O-zU94vDNbI"
   image: "https://i.ytimg.com/vi/O-zU94vDNbI/maxresdefault.jpg"
   homepage: featured
+
+- name:
+    en: "Levoit ESPHome: local firmware for Levoit air purifiers and humidifiers"
+  description:
+    en: "Levoit ESPHome replaces the cloud-only VeSync firmware on Levoit air purifiers and humidifiers with ESPHome, so they run locally in Home Assistant. It speaks each model's reverse-engineered MCU UART protocol, so it runs on the original ESP module or on a Seeed Studio XIAO ESP32-C3 or ESP32-S3 wired in its place. Supported models include the Core 200S, 300S, 400S and 600S, Vital 100S and 200S, Vital Pet Pro, Everest Air, Sprout, Eleva 300X, OasisMist 450S, Superior 6000S and Classic 300S; several are tested on a XIAO ESP32-C3. The docs site has a flashing and wiring guide for each model, and the protocol is documented. An optional Home Assistant integration (levoit-esphome-ha) adds devices and groups purifiers by room."
+  board: XIAO ESP32-C3, XIAO ESP32-S3
+  category:
+    en: Smart Home
+    zh: 智能家居
+  year: 2025
+  month: 12
+  release_date: 2025-12-20
+  author:
+    en: tuct
+  author_type: GitHub
+  link: https://github.com/tuct/levoit
+  homepage: featured
+  image: https://raw.githubusercontent.com/tuct/levoit/main/docs/images/social-preview.png

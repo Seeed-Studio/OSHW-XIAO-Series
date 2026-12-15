@@ -6462,3 +6462,24 @@ projects:
   link: "https://www.youtube.com/watch?v=Gb95MM0E4hs"
   image: "https://i.ytimg.com/vi/Gb95MM0E4hs/maxresdefault.jpg"
   homepage: catalog
+
+- name:
+    en: "n-mouse(a): An Asymmetrical XIAO nRF52840 Mouse with a Centered Sensor"
+    zh: "n-mouse(a)：居中传感器与非对称布局的 XIAO nRF52840 鼠标"
+  description:
+    en: "A Seeed Studio XIAO nRF52840 runs ZMK 0.4 in a custom mouse with a centered PMW3610 optical sensor. An offset scroll wheel makes room for the sensor layout and an extra index-finger button; Bluetooth profile changes use key combinations, and wired USB use is supported."
+    zh: "这款自制鼠标以 Seeed Studio XIAO nRF52840 运行 ZMK 0.4，采用居中的 PMW3610 光学传感器。偏置滚轮为内部布局和食指额外按键腾出空间，通过按键组合切换蓝牙配置，也支持 USB 有线使用。"
+  board: "XIAO nRF52840 (XIAO BLE)"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 12
+  release_date: 2026-12-11
+  author:
+    en: "Gamiiiiii_Drums"
+    zh: "Gamiiiiii_Drums"
+  author_type: "Reddit"
+  link: "https://www.reddit.com/r/MouseModding/comments/1yig063/update_built_nmousea_centered_sensor_asymmetrical/"
+  image: "https://i.redd.it/lxlsqxsnky6i1.jpeg"
+  homepage: featured

@@ -6483,3 +6483,45 @@ projects:
   link: "https://www.reddit.com/r/MouseModding/comments/1yig063/update_built_nmousea_centered_sensor_asymmetrical/"
   image: "https://i.redd.it/lxlsqxsnky6i1.jpeg"
   homepage: featured
+
+- name:
+    en: "AURA Interactive Smart Hair Clip"
+    zh: "AURA 互动智能发夹"
+  description:
+    en: "AURA pairs a 1.47-inch touchscreen powered by the XIAO nRF52840 Plus with a 3D-printed hair clip. Five digital birds react to taps and head movements, and the display can show music playing on a paired phone."
+    zh: "AURA 将搭载 XIAO nRF52840 Plus 的 1.47 英寸触摸屏装进 3D 打印发夹。屏幕上的五只小鸟会回应轻触、点头和摇头，发夹也能显示蓝牙连接的手机正在播放的音乐。"
+  board: "XIAO nRF52840 Plus"
+  category:
+    en: "Wearables"
+    zh: "可穿戴"
+  year: 2026
+  month: 12
+  release_date: 2026-12-15
+  author:
+    en: "lsw031105guge-bit"
+    zh: "lsw031105guge-bit"
+  author_type: "Hackster.io"
+  link: "https://www.hackster.io/lsw031105guge-bit/building-an-interactive-smart-hair-clip-with-xiao-nrf52840-p-a73904"
+  image: "https://i.ytimg.com/vi/OlMhWE90siQ/hqdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "EE02 Color E-Ink Picture Frame"
+    zh: "EE02 彩色电子纸相框"
+  description:
+    en: "A battery-powered EE02 kit with a XIAO ESP32-S3 Plus drives a 13.3-inch Spectra 6 panel inside a wooden frame. A 3D-printed enclosure hides the electronics behind the mat and lets the battery slide out without tools."
+    zh: "这款木质相框用电池供电的 EE02 套件驱动 13.3 英寸 Spectra 6 彩色电子纸屏，主控为 XIAO ESP32-S3 Plus。3D 打印外壳将电路藏在卡纸背后，无需工具即可取出电池。"
+  board: "XIAO ESP32-S3 Plus"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 10
+  release_date: 2026-10-16
+  author:
+    en: "gaduffl"
+    zh: "gaduffl"
+  author_type: "GitHub"
+  link: "https://github.com/gaduffl/ee02-eink-frame"
+  image: "https://raw.githubusercontent.com/gaduffl/ee02-eink-frame/main/docs/images/photos/picture.jpg"
+  homepage: featured

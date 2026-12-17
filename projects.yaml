@@ -6555,8 +6555,8 @@ projects:
     zh: "使用板载 XIAO ESP32-S3 Plus 的 EE05 与 4.26 英寸墨水屏制作天气仪表板，通过 SenseCraft Seeedash 配置和部署界面，并配套定制打印外壳。"
   board: "XIAO ESP32-S3 Plus"
   category:
-    en: "Robotics"
-    zh: "机器人"
+    en: "Smart Home"
+    zh: "智能家居"
   year: 2026
   month: 8
   release_date: 2026-08-11
@@ -6576,8 +6576,8 @@ projects:
     zh: "使用板载 XIAO ESP32-S3 Plus 的 EE05 套件、4.26 英寸单色墨水屏及 SenseCraft Seeedash HMI 制作 Wi-Fi 天气时间显示器，并配备三维打印外壳。"
   board: "XIAO ESP32-S3 Plus"
   category:
-    en: "Mechanical Keyboard"
-    zh: "机械键盘"
+    en: "Smart Home"
+    zh: "智能家居"
   year: 2026
   month: 8
   release_date: 2026-08-12
@@ -6618,8 +6618,8 @@ projects:
     zh: "使用板载 XIAO ESP32-S3 Plus 的 EE04 与 7.5 英寸单色墨水屏制作计分牌，通过 Wi-Fi 浏览器更新队名、比分及赛事信息。"
   board: "XIAO ESP32-S3 Plus"
   category:
-    en: "LED Lighting"
-    zh: "LED 灯光"
+    en: "Tools & Accessories"
+    zh: "工具配件"
   year: 2025
   month: 12
   release_date: 2025-12-11

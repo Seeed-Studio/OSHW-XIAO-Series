@@ -6534,8 +6534,8 @@ projects:
     zh: "将 XIAO ESP32-C5 用作 DNS 广告拦截器，拦截黑名单域名、在 PSRAM 中缓存 DNS 响应，并通过浏览器进行配置和监控。"
   board: "XIAO ESP32-C5"
   category:
-    en: "Wearables"
-    zh: "可穿戴"
+    en: "IoT"
+    zh: "IoT"
   year: 2026
   month: 12
   release_date: 2026-12-11
@@ -6554,8 +6554,8 @@ projects:
     zh: "由 XIAO nRF52840 Sense 驱动含十五颗 RGB 像素的自行车尾灯板，通过浏览器编辑器经 USB 或 Web Bluetooth 写入颜色和动画帧，并提供道路与自定义模式。"
   board: "XIAO nRF52840 Sense (XIAO BLE Sense)"
   category:
-    en: "Tools & Accessories"
-    zh: "工具配件"
+    en: "LED Lighting"
+    zh: "LED 灯光"
   year: 2026
   month: 12
   release_date: 2026-12-04
@@ -6574,8 +6574,8 @@ projects:
     zh: "将浏览器绘画应用发送的作品展示在配备 ST7735 屏的 XIAO ESP32-C6 桌面伙伴上，通过旋转编码器浏览保存的画作、作者和时间。"
   board: "XIAO ESP32-C6"
   category:
-    en: "Wearables"
-    zh: "可穿戴"
+    en: "IoT"
+    zh: "IoT"
   year: 2026
   month: 12
   release_date: 2026-12-03
@@ -6594,8 +6594,8 @@ projects:
     zh: "将 XIAO ESP32-C3 灯具固件、静态浏览器 MQTT 控制台与网页烧录工具结合，通过独立设备标识防止工作坊多人操作时互相串灯。"
   board: "XIAO ESP32-C3"
   category:
-    en: "Telecommunication"
-    zh: "通信"
+    en: "LED Lighting"
+    zh: "LED 灯光"
   year: 2026
   month: 12
   release_date: 2026-12-09
@@ -6614,8 +6614,8 @@ projects:
     zh: "使用 XIAO ESP32-S3 或 ESP32-S3 Plus 模拟蓝牙键盘与绝对坐标指针，通过 Wi-Fi API 控制，并结合 PC 视觉与 MCP 层操作 iPhone 或 Android 界面。"
   board: "XIAO ESP32-S3, XIAO ESP32-S3 Plus"
   category:
-    en: "AI Gadget"
-    zh: "AI Gadget"
+    en: "Tools & Accessories"
+    zh: "工具配件"
   year: 2026
   month: 12
   release_date: 2026-12-04
@@ -6654,8 +6654,8 @@ projects:
     zh: "在 XIAO ESP32-S3 Sense 上运行 ESP-DL 人员与人脸检测，在板端叠加检测结果，再通过 USB 或 Wi-Fi 传输标注后的 JPEG 图像。"
   board: "XIAO ESP32-S3 Sense"
   category:
-    en: "Wearables"
-    zh: "可穿戴"
+    en: "AI Gadget"
+    zh: "AI Gadget"
   year: 2026
   month: 12
   release_date: 2026-12-13
@@ -6674,8 +6674,8 @@ projects:
     zh: "使用 XIAO nRF52840 Sense 读取板载 IMU 与麦克风并解算姿态，通过 USB 或 BLE 将遥测数据发送到浏览器三维仪表板。"
   board: "XIAO nRF52840 Sense (XIAO BLE Sense)"
   category:
-    en: "LED Lighting"
-    zh: "LED 灯光"
+    en: "Scientific Tools"
+    zh: "科学工具"
   year: 2026
   month: 12
   release_date: 2026-12-16
@@ -6694,8 +6694,8 @@ projects:
     zh: "在持续供电的 XIAO ESP32-C6 上运行 Thread FTD 路由器，通过 Apple Home 配网获取 Thread 数据集，以扩展网络覆盖范围。"
   board: "XIAO ESP32-C6"
   category:
-    en: "Wearables"
-    zh: "可穿戴"
+    en: "Smart Home"
+    zh: "智能家居"
   year: 2026
   month: 12
   release_date: 2026-12-10
@@ -6714,8 +6714,8 @@ projects:
     zh: "使用持续供电的 XIAO ESP32-C6 构建 Zigbee 3.0 调光灯，并以 xiao-ledbar 设备接入 Zigbee2MQTT。"
   board: "XIAO ESP32-C6"
   category:
-    en: "Gaming"
-    zh: "游戏"
+    en: "LED Lighting"
+    zh: "LED 灯光"
   year: 2026
   month: 12
   release_date: 2026-12-07
@@ -6734,8 +6734,8 @@ projects:
     zh: "使用已实测的 XIAO ESP32-S3 在 USB 与 Wi-Fi 之间转发无人机视频及控制数据，让 PC 保留原有 Wi-Fi 连接，并在 PC 控制停止时触发看门狗保护。"
   board: "XIAO ESP32-S3"
   category:
-    en: "Mechanical Keyboard"
-    zh: "机械键盘"
+    en: "Robotics"
+    zh: "机器人"
   year: 2026
   month: 12
   release_date: 2026-12-11
@@ -6754,8 +6754,8 @@ projects:
     zh: "将已实测的 XIAO ESP32-S3 用作 USB HID 与 SSH 适配器，通过 BLE 接收 KeyCmd 手机应用发来的 Openterface KeyMod 协议指令。"
   board: "XIAO ESP32-S3"
   category:
-    en: "Mechanical Keyboard"
-    zh: "机械键盘"
+    en: "Tools & Accessories"
+    zh: "工具配件"
   year: 2026
   month: 12
   release_date: 2026-12-16
@@ -6774,8 +6774,8 @@ projects:
     zh: "将 XIAO ESP32-C6 与两块 MCP2515 CAN 模块接在 Hoval HomeVent 设备和墙面控制器之间，通过 Zigbee2MQTT 向 Home Assistant 提供通风控制与传感数据。"
   board: "XIAO ESP32-C6"
   category:
-    en: "Mechanical Keyboard"
-    zh: "机械键盘"
+    en: "Smart Home"
+    zh: "智能家居"
   year: 2026
   month: 12
   release_date: 2026-12-16

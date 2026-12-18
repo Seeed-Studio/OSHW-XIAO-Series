@@ -7058,3 +7058,171 @@ projects:
   link: "https://www.youtube.com/watch?v=ta8LASolzT8"
   image: "https://i.ytimg.com/vi/ta8LASolzT8/maxresdefault.jpg"
   homepage: featured
+
+- name:
+    en: "Xiaozhi AI Voice Assistant"
+    zh: "小智 AI 语音助手"
+  description:
+    en: "Adapts Xiaozhi firmware to the XIAO ESP32-S3 Sense using its onboard PDM microphone, an SSD1306 OLED and a MAX98357A speaker amplifier; the camera is removed."
+    zh: "将小智固件适配到 XIAO ESP32-S3 Sense，使用板载 PDM 麦克风、SSD1306 OLED 与 MAX98357A 扬声器功放进行语音交互；该方案移除了摄像头。"
+  board: "XIAO ESP32-S3 Sense"
+  category:
+    en: "AI Gadget"
+    zh: "AI Gadget"
+  year: 2026
+  month: 12
+  release_date: 2026-12-15
+  author:
+    en: "ShahbazCoder1"
+    zh: "ShahbazCoder1"
+  author_type: "GitHub"
+  link: "https://github.com/ShahbazCoder1/xiaozhi-xiao-esp32s3-sense"
+  image: "https://raw.githubusercontent.com/ShahbazCoder1/xiaozhi-xiao-esp32s3-sense/master/docs/circuit-diagram.png"
+  homepage: catalog
+
+- name:
+    en: "Zigbee String Light Driver"
+    zh: "Zigbee 电池灯串驱动板"
+  description:
+    en: "Designs a XIAO nRF54LM20A Zigbee controller for one or two battery light strings, with dimming, effects and Home Assistant integration. The current custom PCB is designed but not yet manufactured."
+    zh: "设计基于 XIAO nRF54LM20A 的 Zigbee 电池灯串控制器，支持一路或两路灯串调光、灯效及 Home Assistant 接入；当前定制 PCB 已完成设计，尚未制造。"
+  board: "XIAO nRF54LM20A"
+  category:
+    en: "LED Lighting"
+    zh: "LED 灯光"
+  year: 2026
+  month: 12
+  release_date: 2026-12-03
+  author:
+    en: "mrdarrengriffin"
+    zh: "mrdarrengriffin"
+  author_type: "GitHub"
+  link: "https://github.com/mrdarrengriffin/string-light-driver"
+  image: "https://raw.githubusercontent.com/mrdarrengriffin/string-light-driver/main/hardware-fresh/renders/board-top.png"
+  homepage: catalog
+
+- name:
+    en: "Jarvis Local Voice Desk Robot"
+    zh: "Jarvis 本地语音桌面机器人"
+  description:
+    en: "Pairs a XIAO ESP32-S3 Sense camera, microphone and round display with a laptop or Jetson voice backend for a conversational desk robot with animated expressions. The published Jetson profile mutes voice playback pending speaker tests."
+    zh: "将 XIAO ESP32-S3 Sense 摄像头、麦克风和圆屏与笔记本或 Jetson 语音后端连接，构建带表情的对话桌面机器人；公开的 Jetson 配置在扬声器测试前默认静音。"
+  board: "XIAO ESP32-S3 Sense"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 12
+  release_date: 2026-12-06
+  author:
+    en: "KayxiaongLee"
+    zh: "KayxiaongLee"
+  author_type: "GitHub"
+  link: "https://github.com/KayxiaongLee/Jarvis"
+  image: "https://raw.githubusercontent.com/KayxiaongLee/Jarvis/main/cad/renders/jarvis_3q.png"
+  homepage: catalog
+
+- name:
+    en: "Leaning BLARE Alarm Clock"
+    zh: "Leaning BLARE 火焰底座闹钟"
+  description:
+    en: "Builds a USB-powered desk alarm clock around a XIAO ESP32-C3, four Cherry MX switches, a display and a buzzer, with a removable three-color flame stand and printable enclosure designs."
+    zh: "使用 XIAO ESP32-C3、四颗 Cherry MX 按键、显示屏和蜂鸣器制作 USB 供电桌面闹钟，并提供可拆卸三色火焰底座与可打印外壳设计。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 12
+  release_date: 2026-12-06
+  author:
+    en: "raczjonathan12"
+    zh: "raczjonathan12"
+  author_type: "GitHub"
+  link: "https://github.com/raczjonathan12/blare-clock"
+  image: "https://raw.githubusercontent.com/raczjonathan12/blare-clock/main/images/clock_with_flame_stand.png"
+  homepage: catalog
+
+- name:
+    en: "Drone Mini FC Flight Controller Design"
+    zh: "Drone Mini FC 微型无人机飞控设计"
+  description:
+    en: "Designs a compact XIAO ESP32-S3 flight-controller PCB and matching printable frame for a mini quadcopter, combining an MPU6050 IMU and four MOSFET drivers for coreless motors."
+    zh: "为微型四旋翼设计基于 XIAO ESP32-S3 的紧凑飞控 PCB 与配套可打印机架，集成 MPU6050 惯性传感器和四路空心杯电机 MOSFET 驱动。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "Hardware Design"
+    zh: "硬件设计"
+  year: 2026
+  month: 12
+  release_date: 2026-12-03
+  author:
+    en: "reyhan23307-alt"
+    zh: "reyhan23307-alt"
+  author_type: "GitHub"
+  link: "https://github.com/reyhan23307-alt/drone-mini-fc"
+  image: "https://raw.githubusercontent.com/reyhan23307-alt/drone-mini-fc/main/images/banner.png"
+  homepage: catalog
+
+- name:
+    en: "MAP Offline E-paper Voice Companion"
+    zh: "MAP 离线墨水屏语音伙伴"
+  description:
+    en: "Runs quantized speech recognition on a XIAO ESP32-S3 Sense for a pocket e-paper task companion. It stores offline task edits in NVS, syncs over HTTPS and can relay voice queries over BLE."
+    zh: "在 XIAO ESP32-S3 Sense 上运行量化语音识别，构建口袋墨水屏任务伙伴，在 NVS 保存离线任务修改、经 HTTPS 同步，并可通过 BLE 转发语音查询。"
+  board: "XIAO ESP32-S3 Sense"
+  category:
+    en: "AI Gadget"
+    zh: "AI Gadget"
+  year: 2026
+  month: 12
+  release_date: 2026-12-05
+  author:
+    en: "MinhHoag"
+    zh: "MinhHoag"
+  author_type: "GitHub"
+  link: "https://github.com/MinhHoag/map-device"
+  image: "https://raw.githubusercontent.com/MinhHoag/map-device/main/assets/prototype-breadboard.jpg"
+  homepage: catalog
+
+- name:
+    en: "Guardian Band On-device Fall Detection Prototype"
+    zh: "Guardian Band 端侧跌倒检测原型"
+  description:
+    en: "Uses a XIAO ESP32-C3 and six-axis IMU for on-device wrist-motion fall detection, with an RGB alert and capacitive-touch cancellation. This is an ongoing student prototype, not a clinically validated safety device."
+    zh: "使用 XIAO ESP32-C3 与六轴 IMU 在腕部进行端侧跌倒检测，通过 RGB 灯提示并支持电容触摸取消；项目仍为学生原型，不是经过临床验证的安全设备。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "Wearables"
+    zh: "可穿戴"
+  year: 2026
+  month: 12
+  release_date: 2026-12-13
+  author:
+    en: "rajdeep-3305"
+    zh: "rajdeep-3305"
+  author_type: "GitHub"
+  link: "https://github.com/rajdeep-3305/guardian-band"
+  image: "https://raw.githubusercontent.com/rajdeep-3305/guardian-band/main/hardware/prototype_worn.jpg"
+  homepage: catalog
+
+- name:
+    en: "SynapSense Wrist Motion Alert Prototype"
+    zh: "SynapSense 腕部运动告警原型"
+  description:
+    en: "Uses the onboard IMU of a XIAO nRF52840 Sense to detect rhythmic wrist shaking and some falls, then alerts a phone over BLE. It is an educational prototype, not a medical device or epilepsy diagnostic tool."
+    zh: "使用 XIAO nRF52840 Sense 板载 IMU 检测腕部节律性抖动及部分跌倒，并通过 BLE 向手机发送告警；这是教学原型，不是医疗设备，也不能诊断癫痫。"
+  board: "XIAO nRF52840 Sense (XIAO BLE Sense)"
+  category:
+    en: "Wearables"
+    zh: "可穿戴"
+  year: 2026
+  month: 12
+  release_date: 2026-12-13
+  author:
+    en: "Tommy228265"
+    zh: "Tommy228265"
+  author_type: "GitHub"
+  link: "https://github.com/Tommy228265/ECE-GY-6483-Final-Project"
+  image: "https://raw.githubusercontent.com/Tommy228265/ECE-GY-6483-Final-Project/main/Project/enclosure/enclosure_preview.png"
+  homepage: catalog

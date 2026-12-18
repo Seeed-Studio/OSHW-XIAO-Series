@@ -6953,3 +6953,108 @@ projects:
   author_type: "GitHub"
   link: "https://github.com/mg-beep/hoval-homevent-can-zigbee"
   homepage: catalog
+
+- name:
+    en: "AI-prompted Virtual Desk Cat"
+    zh: "AI 提示词生成的桌面虚拟猫"
+  description:
+    en: "Uses the XIAO 1.47-inch Touch Display with its XIAO ESP32-S3 Plus controller to run a virtual desk cat created through an AI-prompt workflow, with the project shared on CodeCraft Hub."
+    zh: "在板载 XIAO ESP32-S3 Plus 的 1.47 英寸触控屏上运行通过 AI 提示词工作流生成的桌面虚拟猫，并在 CodeCraft Hub 分享项目。"
+  board: "XIAO ESP32-S3 Plus"
+  category:
+    en: "AI Gadget"
+    zh: "AI Gadget"
+  year: 2026
+  month: 12
+  release_date: 2026-12-03
+  author:
+    en: "Seeed Studio"
+    zh: "Seeed Studio"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=J73R-pz7zRg"
+  image: "https://i.ytimg.com/vi/J73R-pz7zRg/maxresdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "EE05 Seeedash E-paper Weather Dashboard"
+    zh: "EE05 Seeedash 墨水屏天气仪表板"
+  description:
+    en: "Uses an EE05 board with XIAO ESP32-S3 Plus and a 4.26-inch e-paper panel to build a weather dashboard, configuring and deploying its interface through SenseCraft Seeedash with a custom printed enclosure."
+    zh: "使用板载 XIAO ESP32-S3 Plus 的 EE05 与 4.26 英寸墨水屏制作天气仪表板，通过 SenseCraft Seeedash 配置和部署界面，并配套定制打印外壳。"
+  board: "XIAO ESP32-S3 Plus"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 8
+  release_date: 2026-08-11
+  author:
+    en: "IoT Projects Ideas"
+    zh: "IoT Projects Ideas"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=jI3Hlm3fOEo"
+  image: "https://i.ytimg.com/vi/jI3Hlm3fOEo/maxresdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "EE05 Low-power Weather and Time Display"
+    zh: "EE05 低功耗天气与时间显示器"
+  description:
+    en: "Builds a Wi-Fi weather and time display using the EE05 kit with XIAO ESP32-S3 Plus, a 4.26-inch monochrome e-paper panel and SenseCraft Seeedash HMI, housed in a 3D-printed enclosure."
+    zh: "使用板载 XIAO ESP32-S3 Plus 的 EE05 套件、4.26 英寸单色墨水屏及 SenseCraft Seeedash HMI 制作 Wi-Fi 天气时间显示器，并配备三维打印外壳。"
+  board: "XIAO ESP32-S3 Plus"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 8
+  release_date: 2026-08-12
+  author:
+    en: "Neura Innovation"
+    zh: "Neura Innovation"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=H6tNrw7OI_w"
+  image: "https://i.ytimg.com/vi/H6tNrw7OI_w/maxresdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "Pocket Wi-Fi E-paper TXT Reader"
+    zh: "口袋 Wi-Fi 墨水屏 TXT 阅读器"
+  description:
+    en: "Uses an EE04 XIAO ESP32-S3 Plus board and a 2.13-inch e-paper panel to upload TXT books over Wi-Fi, paginate them for offline reading and remember the last page after reboot."
+    zh: "使用板载 XIAO ESP32-S3 Plus 的 EE04 与 2.13 英寸墨水屏，经 Wi-Fi 上传 TXT 书籍、自动分页供离线阅读，并在重启后恢复上次阅读页。"
+  board: "XIAO ESP32-S3 Plus"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 3
+  release_date: 2026-03-23
+  author:
+    en: "Tech Talkies"
+    zh: "Tech Talkies"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=8fOCvRHi8e8"
+  image: "https://i.ytimg.com/vi/8fOCvRHi8e8/maxresdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "Wi-Fi E-paper Scoreboard"
+    zh: "Wi-Fi 墨水屏计分牌"
+  description:
+    en: "Uses an EE04 board with XIAO ESP32-S3 Plus and a 7.5-inch monochrome e-paper display for a scoreboard whose team names, scores and event information can be updated from a browser over Wi-Fi."
+    zh: "使用板载 XIAO ESP32-S3 Plus 的 EE04 与 7.5 英寸单色墨水屏制作计分牌，通过 Wi-Fi 浏览器更新队名、比分及赛事信息。"
+  board: "XIAO ESP32-S3 Plus"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2025
+  month: 12
+  release_date: 2025-12-11
+  author:
+    en: "gokux"
+    zh: "gokux"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=ta8LASolzT8"
+  image: "https://i.ytimg.com/vi/ta8LASolzT8/maxresdefault.jpg"
+  homepage: featured

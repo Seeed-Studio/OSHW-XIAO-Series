@@ -6527,6 +6527,434 @@ projects:
   homepage: featured
 
 - name:
+    en: "OP-Z Embedded Companion"
+    zh: "OP-Z 蓝牙伴侣屏"
+  description:
+    en: "A XIAO ESP32-C6 receives the OP-Z synthesizer state over Bluetooth and displays tracks, sounds, mixer, steps and tempo on a small IPS screen without changing the OP-Z firmware."
+    zh: "使用 XIAO ESP32-C6 通过蓝牙接收 OP-Z 合成器状态，在小型 IPS 屏上显示音轨、音色、混音、步进及速度，无需修改 OP-Z 固件。"
+  board: "XIAO ESP32-C6"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 12
+  release_date: 2026-12-16
+  author:
+    en: "Delorfindel"
+    zh: "Delorfindel"
+  author_type: "GitHub"
+  link: "https://github.com/Delorfindel/opz-esp-companion"
+  image: "https://raw.githubusercontent.com/Delorfindel/opz-esp-companion/master/docs/images/hero.png"
+  homepage: featured
+
+- name:
+    en: "Spider Bot Phone-controlled Scout"
+    zh: "手机遥控八足侦察机器人"
+  description:
+    en: "Uses a XIAO ESP32-S3 Sense running MicroPython to host a phone-control web page, stream camera video and drive eight servos through two PCA9685 boards for an eight-legged scout robot."
+    zh: "使用运行 MicroPython 的 XIAO ESP32-S3 Sense 提供手机控制网页与摄像头视频，通过两块 PCA9685 驱动八个舵机，控制八足侦察机器人。"
+  board: "XIAO ESP32-S3 Sense"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 12
+  release_date: 2026-12-10
+  author:
+    en: "bluetooth47"
+    zh: "bluetooth47"
+  author_type: "GitHub"
+  link: "https://github.com/bluetooth47/spider-bot-final-project"
+  image: "https://raw.githubusercontent.com/bluetooth47/spider-bot-final-project/main/docs/images/hero.jpg"
+  homepage: featured
+
+- name:
+    en: "EE04 Bilingual E-paper Desk Dashboard"
+    zh: "EE04 双语墨水屏桌面仪表板"
+  description:
+    en: "Uses the XIAO ESP32-S3 Plus on an EE04 board to drive a 7.5-inch e-paper dashboard showing weather, air quality, markets, calendar and battery status, with Thai and English interfaces."
+    zh: "使用 EE04 板载的 XIAO ESP32-S3 Plus 驱动 7.5 英寸墨水屏，展示天气、空气质量、市场、日历和电量，并提供泰语与英语界面。"
+  board: "XIAO ESP32-S3 Plus"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 11
+  release_date: 2026-11-27
+  author:
+    en: "LEKPCSTEAM"
+    zh: "LEKPCSTEAM"
+  author_type: "GitHub"
+  link: "https://github.com/LEKPCSTEAM/seeedstudio-epaper-ee04"
+  image: "https://raw.githubusercontent.com/LEKPCSTEAM/seeedstudio-epaper-ee04/master/docs/dashboard-en.png"
+  homepage: featured
+
+- name:
+    en: "Google Calendar E-paper Room Sign"
+    zh: "Google 日历墨水屏会议室门牌"
+  description:
+    en: "Uses an EE04 board with XIAO ESP32-S3 Plus and a 4.2-inch e-paper panel to display Google Calendar room bookings, conflicts and booking QR codes, sleeping between meaningful updates."
+    zh: "使用板载 XIAO ESP32-S3 Plus 的 EE04 与 4.2 英寸墨水屏显示 Google 日历会议室预约、冲突和预约二维码，仅在内容变化时更新，其余时间休眠。"
+  board: "XIAO ESP32-S3 Plus"
+  category:
+    en: "IoT"
+    zh: "IoT"
+  year: 2026
+  month: 12
+  release_date: 2026-12-10
+  author:
+    en: "JosePavasG"
+    zh: "JosePavasG"
+  author_type: "GitHub"
+  link: "https://github.com/JosePavasG/room-sign-epaper"
+  image: "https://raw.githubusercontent.com/JosePavasG/room-sign-epaper/main/case/renders/wall.jpg"
+  homepage: featured
+
+- name:
+    en: "Unitree G1 Wireless E-stop Prototype"
+    zh: "Unitree G1 无线急停原型"
+  description:
+    en: "Uses two XIAO ESP32-C6 boards as ESP-NOW sender and receiver for a Unitree G1 emergency-stop input, with link-loss handling. This lab research prototype is not safety-certified."
+    zh: "使用两块 XIAO ESP32-C6 作为 ESP-NOW 发送与接收端，连接 Unitree G1 急停输入并处理失联情况；这是实验室研究原型，未通过安全认证。"
+  board: "XIAO ESP32-C6"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 12
+  release_date: 2026-12-10
+  author:
+    en: "ppruente"
+    zh: "ppruente"
+  author_type: "GitHub"
+  link: "https://github.com/ppruente/g1-remote-estop"
+  image: "https://raw.githubusercontent.com/ppruente/g1-remote-estop/main/docs/sender_and_receiver.jpg"
+  homepage: featured
+
+- name:
+    en: "Voice-controlled AI Rover with reSpeaker Flex"
+    zh: "reSpeaker Flex 语音控制 AI 巡逻车"
+  description:
+    en: "Connects a reSpeaker Flex microphone array and XIAO ESP32-S3 to a Waveshare UGV02 rover. The XIAO handles the wake word, streams voice to Gemini Live and translates returned tool calls into rover commands."
+    zh: "将 reSpeaker Flex 麦克风阵列与 XIAO ESP32-S3 接入 Waveshare UGV02 小车，由 XIAO 处理唤醒词、将语音发送到 Gemini Live，并把返回的工具调用转换为小车指令。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 12
+  release_date: 2026-12-11
+  author:
+    en: "CircuitDigest"
+    zh: "CircuitDigest"
+  author_type: "GitHub"
+  link: "https://github.com/CircuitDigest/voice-controlled-ai-robot"
+  image: "https://raw.githubusercontent.com/CircuitDigest/voice-controlled-ai-robot/main/docs/images/voice-controlled-ai-robot.jpg"
+  homepage: featured
+
+- name:
+    en: "Pocket Cat Three-button Virtual Pet"
+    zh: "Pocket Cat 三键虚拟宠物"
+  description:
+    en: "Runs a three-button virtual pet on a XIAO ESP32-S3 and ST7789 display, with feeding, cleaning, minigames, persistent pet state and a printable enclosure."
+    zh: "使用 XIAO ESP32-S3 与 ST7789 屏运行三键虚拟宠物，提供喂食、清洁、小游戏、状态保存及可打印外壳。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "Gaming"
+    zh: "游戏"
+  year: 2026
+  month: 12
+  release_date: 2026-12-17
+  author:
+    en: "Zyziek055"
+    zh: "Zyziek055"
+  author_type: "GitHub"
+  link: "https://github.com/Zyziek055/pocket-cat-esp32"
+  image: "https://raw.githubusercontent.com/Zyziek055/pocket-cat-esp32/public/assets/pet.png"
+  homepage: featured
+
+- name:
+    en: "Whisper AI Push-to-talk Ring"
+    zh: "Whisper AI 按键语音戒指"
+  description:
+    en: "Streams whispered speech from a XIAO nRF52840 Sense ring to a plain XIAO nRF52840 USB dongle over BLE. The dongle appears as a USB microphone and keyboard for voice-enabled desktop apps."
+    zh: "由 XIAO nRF52840 Sense 戒指经 BLE 将低声语音发送到标准版 XIAO nRF52840 USB 接收器，接收器模拟 USB 麦克风与键盘，供支持语音输入的桌面应用使用。"
+  board: "XIAO nRF52840 Sense (XIAO BLE Sense), XIAO nRF52840 (XIAO BLE)"
+  category:
+    en: "Wearables"
+    zh: "可穿戴"
+  year: 2026
+  month: 12
+  release_date: 2026-12-17
+  author:
+    en: "datawisperers"
+    zh: "datawisperers"
+  author_type: "GitHub"
+  link: "https://github.com/datawisperers/ai-ring"
+  image: "https://raw.githubusercontent.com/datawisperers/ai-ring/main/docs/images/hero-light.jpg"
+  homepage: featured
+
+- name:
+    en: "ESP Adblock DNS Sinkhole"
+    zh: "ESP Adblock DNS 广告拦截器"
+  description:
+    en: "Turns a XIAO ESP32-C5 into a DNS sinkhole that blocks listed advertising domains, caches DNS responses in PSRAM and provides a browser-based setup and monitoring interface."
+    zh: "将 XIAO ESP32-C5 用作 DNS 广告拦截器，拦截黑名单域名、在 PSRAM 中缓存 DNS 响应，并通过浏览器进行配置和监控。"
+  board: "XIAO ESP32-C5"
+  category:
+    en: "IoT"
+    zh: "IoT"
+  year: 2026
+  month: 12
+  release_date: 2026-12-11
+  author:
+    en: "coconut-is-tasty"
+    zh: "coconut-is-tasty"
+  author_type: "GitHub"
+  link: "https://github.com/coconut-is-tasty/esp-adblock"
+  homepage: catalog
+
+- name:
+    en: "BikeRGB Programmable Bicycle Tail Light"
+    zh: "BikeRGB 可编程自行车尾灯"
+  description:
+    en: "A XIAO nRF52840 Sense controls a 15-pixel RGB bicycle tail-light board. A browser editor writes custom colors and animation frames over USB or Web Bluetooth, with separate road and custom modes."
+    zh: "由 XIAO nRF52840 Sense 驱动含十五颗 RGB 像素的自行车尾灯板，通过浏览器编辑器经 USB 或 Web Bluetooth 写入颜色和动画帧，并提供道路与自定义模式。"
+  board: "XIAO nRF52840 Sense (XIAO BLE Sense)"
+  category:
+    en: "LED Lighting"
+    zh: "LED 灯光"
+  year: 2026
+  month: 12
+  release_date: 2026-12-04
+  author:
+    en: "ph1230-1597"
+    zh: "ph1230-1597"
+  author_type: "GitHub"
+  link: "https://github.com/ph1230-1597/bikergb"
+  homepage: catalog
+
+- name:
+    en: "Drawn to Taco Desk Buddy"
+    zh: "Drawn to Taco 远程绘画桌面伙伴"
+  description:
+    en: "Displays drawings sent from a browser painting app on a XIAO ESP32-C6 desk buddy with an ST7735 screen. A rotary encoder browses saved art with the sender name and time."
+    zh: "将浏览器绘画应用发送的作品展示在配备 ST7735 屏的 XIAO ESP32-C6 桌面伙伴上，通过旋转编码器浏览保存的画作、作者和时间。"
+  board: "XIAO ESP32-C6"
+  category:
+    en: "IoT"
+    zh: "IoT"
+  year: 2026
+  month: 12
+  release_date: 2026-12-03
+  author:
+    en: "Tessavana"
+    zh: "Tessavana"
+  author_type: "GitHub"
+  link: "https://github.com/Tessavana/drawn-to-taco"
+  homepage: catalog
+
+- name:
+    en: "XIAO Deer Lamp MQTT Workshop"
+    zh: "XIAO 小鹿灯 MQTT 控灯工作坊"
+  description:
+    en: "Combines XIAO ESP32-C3 lamp firmware with a static browser MQTT console and web flasher. Per-device identifiers let workshop participants control their own lamps without cross-control."
+    zh: "将 XIAO ESP32-C3 灯具固件、静态浏览器 MQTT 控制台与网页烧录工具结合，通过独立设备标识防止工作坊多人操作时互相串灯。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "LED Lighting"
+    zh: "LED 灯光"
+  year: 2026
+  month: 12
+  release_date: 2026-12-09
+  author:
+    en: "sunwenying"
+    zh: "sunwenying"
+  author_type: "GitHub"
+  link: "https://github.com/sunwenying/xiao-xiaolu-lamp"
+  homepage: catalog
+
+- name:
+    en: "XIAO Phone Agent BLE HID Controller"
+    zh: "XIAO Phone Agent 蓝牙手机控制器"
+  description:
+    en: "Uses XIAO ESP32-S3 or ESP32-S3 Plus as a BLE keyboard and absolute pointer controlled through Wi-Fi APIs. A PC vision and MCP layer lets agents interact with iPhone or Android interfaces."
+    zh: "使用 XIAO ESP32-S3 或 ESP32-S3 Plus 模拟蓝牙键盘与绝对坐标指针，通过 Wi-Fi API 控制，并结合 PC 视觉与 MCP 层操作 iPhone 或 Android 界面。"
+  board: "XIAO ESP32-S3, XIAO ESP32-S3 Plus"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 12
+  release_date: 2026-12-04
+  author:
+    en: "YoudiasGray"
+    zh: "YoudiasGray"
+  author_type: "GitHub"
+  link: "https://github.com/YoudiasGray/xiao-esp32s3-phone-agent"
+  homepage: catalog
+
+- name:
+    en: "RoboEyes Wireless AI Desk Companion"
+    zh: "RoboEyes 无线双主控 AI 桌面伙伴"
+  description:
+    en: "Runs animated OLED eyes on a battery-powered XIAO ESP32-C6 and connects it over ESP-NOW to a Waveshare ESP32-S3-CAM audio node, with a local Python voice-AI backend."
+    zh: "由电池供电的 XIAO ESP32-C6 驱动 OLED 动态眼睛，经 ESP-NOW 连接负责音频的 Waveshare ESP32-S3-CAM，并与本地 Python 语音 AI 后端配合。"
+  board: "XIAO ESP32-C6"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 12
+  release_date: 2026-12-03
+  author:
+    en: "Donaldisme"
+    zh: "Donaldisme"
+  author_type: "GitHub"
+  link: "https://github.com/Donaldisme/RoboEyes-AI-Companion"
+  homepage: catalog
+
+- name:
+    en: "On-device Person and Face Detection"
+    zh: "端侧人员与人脸检测"
+  description:
+    en: "Runs ESP-DL person and face detection on the XIAO ESP32-S3 Sense, overlays detection results locally, and streams annotated JPEG frames over USB or Wi-Fi."
+    zh: "在 XIAO ESP32-S3 Sense 上运行 ESP-DL 人员与人脸检测，在板端叠加检测结果，再通过 USB 或 Wi-Fi 传输标注后的 JPEG 图像。"
+  board: "XIAO ESP32-S3 Sense"
+  category:
+    en: "AI Gadget"
+    zh: "AI Gadget"
+  year: 2026
+  month: 12
+  release_date: 2026-12-13
+  author:
+    en: "oskarierys"
+    zh: "oskarierys"
+  author_type: "GitHub"
+  link: "https://github.com/oskarierys/esp32s3-sense-edge-vision"
+  homepage: catalog
+
+- name:
+    en: "Real-time Sensor and 3D Orientation Dashboard"
+    zh: "实时传感与三维姿态仪表板"
+  description:
+    en: "Uses the XIAO nRF52840 Sense to read its onboard IMU and microphone, calculate orientation, and send telemetry over USB or BLE to a browser-based 3D dashboard."
+    zh: "使用 XIAO nRF52840 Sense 读取板载 IMU 与麦克风并解算姿态，通过 USB 或 BLE 将遥测数据发送到浏览器三维仪表板。"
+  board: "XIAO nRF52840 Sense (XIAO BLE Sense)"
+  category:
+    en: "Scientific Tools"
+    zh: "科学工具"
+  year: 2026
+  month: 12
+  release_date: 2026-12-16
+  author:
+    en: "Kenny0928"
+    zh: "Kenny0928"
+  author_type: "GitHub"
+  link: "https://github.com/Kenny0928/xiao-nrf52840-sense-hud"
+  homepage: catalog
+
+- name:
+    en: "Matter-over-Thread Coverage Extender"
+    zh: "Matter-over-Thread 网络覆盖扩展器"
+  description:
+    en: "Runs a mains- or USB-powered Thread FTD router on the XIAO ESP32-C6. Commissioning through Apple Home supplies the Thread dataset so the board can extend network coverage."
+    zh: "在持续供电的 XIAO ESP32-C6 上运行 Thread FTD 路由器，通过 Apple Home 配网获取 Thread 数据集，以扩展网络覆盖范围。"
+  board: "XIAO ESP32-C6"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 12
+  release_date: 2026-12-10
+  author:
+    en: "l0cut15"
+    zh: "l0cut15"
+  author_type: "GitHub"
+  link: "https://github.com/l0cut15/c6-thread-extender"
+  homepage: catalog
+
+- name:
+    en: "Zigbee Dimmable LED Bar"
+    zh: "Zigbee 调光灯条"
+  description:
+    en: "Runs a permanently powered Zigbee 3.0 dimmable lamp on the XIAO ESP32-C6 and integrates it with Zigbee2MQTT as the xiao-ledbar device."
+    zh: "使用持续供电的 XIAO ESP32-C6 构建 Zigbee 3.0 调光灯，并以 xiao-ledbar 设备接入 Zigbee2MQTT。"
+  board: "XIAO ESP32-C6"
+  category:
+    en: "LED Lighting"
+    zh: "LED 灯光"
+  year: 2026
+  month: 12
+  release_date: 2026-12-07
+  author:
+    en: "direk"
+    zh: "direk"
+  author_type: "GitHub"
+  link: "https://github.com/direk/xiao-c6-zigbee-ledbar"
+  homepage: catalog
+
+- name:
+    en: "Bumblebee USB Bridge for Wi-Fi Drones"
+    zh: "Bumblebee Wi-Fi 无人机 USB 桥接器"
+  description:
+    en: "Uses a tested XIAO ESP32-S3 USB-to-Wi-Fi bridge to relay drone video and control packets to a PC that keeps its own Wi-Fi connection, with a watchdog-triggered failsafe when PC control stops."
+    zh: "使用已实测的 XIAO ESP32-S3 在 USB 与 Wi-Fi 之间转发无人机视频及控制数据，让 PC 保留原有 Wi-Fi 连接，并在 PC 控制停止时触发看门狗保护。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 12
+  release_date: 2026-12-11
+  author:
+    en: "Marlinski"
+    zh: "Marlinski"
+  author_type: "GitHub"
+  link: "https://github.com/Marlinski/bumblebee"
+  homepage: catalog
+
+- name:
+    en: "KeyMod BLE Keyboard and SSH Dongle"
+    zh: "KeyMod 蓝牙键鼠与 SSH 适配器"
+  description:
+    en: "Turns a tested XIAO ESP32-S3 into a USB HID and SSH dongle controlled from the KeyCmd mobile app over BLE using the Openterface KeyMod protocol."
+    zh: "将已实测的 XIAO ESP32-S3 用作 USB HID 与 SSH 适配器，通过 BLE 接收 KeyCmd 手机应用发来的 Openterface KeyMod 协议指令。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 12
+  release_date: 2026-12-16
+  author:
+    en: "Hanzo-Huang"
+    zh: "Hanzo-Huang"
+  author_type: "GitHub"
+  link: "https://github.com/Hanzo-Huang/KeyMod-ESP32S3"
+  homepage: catalog
+
+- name:
+    en: "Hoval HomeVent CAN-to-Zigbee Gateway"
+    zh: "Hoval HomeVent CAN 转 Zigbee 网关"
+  description:
+    en: "Places a XIAO ESP32-C6 and two MCP2515 CAN modules between a Hoval HomeVent unit and its wall controller, exposing ventilation control and sensor readings to Home Assistant through Zigbee2MQTT."
+    zh: "将 XIAO ESP32-C6 与两块 MCP2515 CAN 模块接在 Hoval HomeVent 设备和墙面控制器之间，通过 Zigbee2MQTT 向 Home Assistant 提供通风控制与传感数据。"
+  board: "XIAO ESP32-C6"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 12
+  release_date: 2026-12-16
+  author:
+    en: "mg-beep"
+    zh: "mg-beep"
+  author_type: "GitHub"
+  link: "https://github.com/mg-beep/hoval-homevent-can-zigbee"
+  homepage: catalog
+
+- name:
     en: "AI-prompted Virtual Desk Cat"
     zh: "AI 提示词生成的桌面虚拟猫"
   description:

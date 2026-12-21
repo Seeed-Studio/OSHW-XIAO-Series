@@ -7226,3 +7226,108 @@ projects:
   link: "https://github.com/Tommy228265/ECE-GY-6483-Final-Project"
   image: "https://raw.githubusercontent.com/Tommy228265/ECE-GY-6483-Final-Project/main/Project/enclosure/enclosure_preview.png"
   homepage: catalog
+
+- name:
+    en: "Browser-Controlled USB to I²C Bridge"
+    zh: "浏览器控制的 USB 转 I²C 桥接器"
+  description:
+    en: "A XIAO ESP32-S3 on the XIAO expansion board connects USB to an I²C bus so a browser interface can interact with attached chips."
+    zh: "XIAO ESP32-S3 搭配扩展板连接 USB 和 I²C 总线，让用户在浏览器中操作外接芯片。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 12
+  release_date: 2026-12-07
+  author:
+    en: "Hot_Performance8013"
+    zh: "Hot_Performance8013"
+  author_type: "Other"
+  link: "https://www.reddit.com/r/esp32/comments/1yf4nmz/esp32s3_xiao_qt_py_as_usb_to_i2c_bridge_with_gui/"
+  image: "https://i.redd.it/h3e1uom9e56i1.png"
+  homepage: catalog
+
+- name:
+    en: "BLE Race Tags and Receiver"
+    zh: "蓝牙赛事计时标签与接收器"
+  description:
+    en: "XIAO nRF52840 boards act as battery-powered BLE tags and a receiver for a race timing system paired with an iOS app."
+    zh: "使用 XIAO nRF52840 分别制作纽扣电池供电的蓝牙标签和接收器，配合 iOS 应用记录赛事成绩。"
+  board: "XIAO nRF52840 (XIAO BLE)"
+  category:
+    en: "IoT"
+    zh: "IoT"
+  year: 2026
+  month: 12
+  release_date: 2026-12-12
+  author:
+    en: "tkmbn"
+    zh: "tkmbn"
+  author_type: "Other"
+  link: "https://qiita.com/tkmbn/items/2e6ec9af3f8e240572fd"
+  image: "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/285596/f3dc2792-cc20-4a77-9902-05afce9ede37.png"
+  homepage: catalog
+
+- name:
+    en: "Desk Thing Study Activity Monitor"
+    zh: "Desk Thing 书桌学习状态监测器"
+  description:
+    en: "A XIAO ESP32-S3 Sense combines camera and radar sensing at a desk. A separate computer uses the observations to predict focus periods and suggest tasks."
+    zh: "XIAO ESP32-S3 Sense 配合摄像头和毫米波雷达采集书桌前的活动数据，由电脑预测专注时段并推荐任务。"
+  board: "XIAO ESP32-S3 Sense"
+  category:
+    en: "IoT"
+    zh: "IoT"
+  year: 2026
+  month: 10
+  release_date: 2026-10-24
+  author:
+    en: "WPurcell06"
+    zh: "WPurcell06"
+  author_type: "GitHub"
+  link: "https://github.com/WPurcell06/desk-thing-siot"
+  image: "https://i.ytimg.com/vi/2-G0IIy5uMI/hqdefault.jpg"
+  homepage: catalog
+
+- name:
+    en: "Zero Relay Chat USB Gateway"
+    zh: "Zero Relay Chat 聊天网关"
+  description:
+    en: "A XIAO nRF52840 or its Sense variant serves as a USB gateway between an experimental mesh chat network and a web console."
+    zh: "XIAO nRF52840 或其 Sense 版本作为 USB 网关，把实验性网状聊天网络接入网页控制台。"
+  board: "XIAO nRF52840 (XIAO BLE), XIAO nRF52840 Sense (XIAO BLE Sense)"
+  category:
+    en: "Telecommunication"
+    zh: "通信"
+  year: 2026
+  month: 12
+  release_date: 2026-12-15
+  author:
+    en: "acidvegas"
+    zh: "acidvegas"
+  author_type: "GitHub"
+  link: "https://github.com/acidvegas/zrc"
+  image: "https://raw.githubusercontent.com/acidvegas/zrc/main/.github/social-preview.png"
+  homepage: catalog
+
+- name:
+    en: "Motion-Controlled Cyber Aquarium"
+    zh: "体感喂食电子水族箱"
+  description:
+    en: "Two XIAO ESP32-C5 boards use ESP-NOW to connect a virtual aquarium and a handheld touchscreen food jar. Tilting the controller feeds the fish."
+    zh: "两块 XIAO ESP32-C5 通过 ESP-NOW 连接电子水族箱与手持触屏鱼食罐，倾斜手柄就能给虚拟鱼儿投食。"
+  board: "XIAO ESP32-C5"
+  category:
+    en: "Gaming"
+    zh: "游戏"
+  year: 2026
+  month: 12
+  release_date: 2026-12-16
+  author:
+    en: "MengDuLi"
+    zh: "MengDuLi"
+  author_type: "Other"
+  link: "https://www.reddit.com/r/esp32/comments/1yly3lb/i_heard_that_keeping_cyber_pets_is_all_the_rage/"
+  image: "https://external-preview.redd.it/b2FtcXRhcWN2dDdpMeLK5rYxIF_eXIXsQ0iHnJwgwGcXeVwBjILF5l7SVTzg.png?width=140&height=78&format=jpg&auto=webp&s=34d5089ff11bbc375287a91827f2467a76049ef6"
+  homepage: catalog

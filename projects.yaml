@@ -7226,3 +7226,24 @@ projects:
   link: "https://github.com/Tommy228265/ECE-GY-6483-Final-Project"
   image: "https://raw.githubusercontent.com/Tommy228265/ECE-GY-6483-Final-Project/main/Project/enclosure/enclosure_preview.png"
   homepage: catalog
+
+- name:
+    en: "PixelPet OLED Keychain"
+    zh: "PixelPet 像素宠物钥匙扣"
+  description:
+    en: "A rechargeable virtual pet built with a XIAO nRF52840 Sense and a 0.96-inch SSD1306 OLED. The onboard motion sensor wakes the display when the keychain is lifted, and the screen sleeps after about eight seconds."
+    zh: "用 XIAO nRF52840 Sense 和 0.96 英寸 SSD1306 OLED 制作的可充电电子宠物。拿起钥匙扣时，板载运动传感器唤醒屏幕，约八秒后自动息屏。"
+  board: "XIAO nRF52840 Sense (XIAO BLE Sense)"
+  category:
+    en: "Gaming"
+    zh: "游戏"
+  year: 2026
+  month: 12
+  author:
+    en: "sophiakim-glitch"
+    zh: "sophiakim-glitch"
+  author_type: "GitHub"
+  link: "https://github.com/sophiakim-glitch/pixelpet-keychain"
+  image: "https://raw.githubusercontent.com/sophiakim-glitch/pixelpet-keychain/main/media/hero.jpg"
+  homepage: featured
+  release_date: 2026-12-21

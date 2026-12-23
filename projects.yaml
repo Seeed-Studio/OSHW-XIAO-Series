@@ -7451,3 +7451,192 @@ projects:
   author_type: "GitHub"
   link: "https://github.com/Igusaya/zmk-config-bagel"
   homepage: catalog
+
+- name:
+    en: "PerPetro Offline Voice-Controlled Quadruped"
+    zh: "PerPetro 离线语音四足机器人"
+  description:
+    en: "A XIAO ESP32-S3 Sense runs ESP-Skainet locally to recognize voice commands and move a 3D-printed quadruped into poses such as sitting or lying down."
+    zh: "XIAO ESP32-S3 Sense 在本地运行 ESP-Skainet 识别语音指令，控制 3D 打印的四足机器人坐下或趴下。"
+  board: "XIAO ESP32-S3 Sense"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 12
+  release_date: 2026-12-11
+  author:
+    en: "gttealainctorw"
+    zh: "gttealainctorw"
+  author_type: "Other"
+  link: "https://www.reddit.com/r/esp32projects/comments/1yimd01/perpetro_xiao_a_tiny_voicecontrolled_quadruped_on/"
+  image: "https://raw.githubusercontent.com/gttealainctorw/Perpetro-Xiao/main/media/perpetro-demo.gif"
+  homepage: featured
+
+- name:
+    en: "Push-Button Doorbell with I²S Audio"
+    zh: "带数字音频播放的按键门铃"
+  description:
+    en: "A XIAO ESP32-S3 Sense detects a doorbell press and sends digital audio over I²S to a MAX98357A amplifier and speaker."
+    zh: "XIAO ESP32-S3 Sense 检测门铃按键，通过 I²S 将提示音送到 MAX98357A 功放和扬声器。"
+  board: "XIAO ESP32-S3 Sense"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 12
+  release_date: 2026-12-15
+  author:
+    en: "analiafigarii39"
+    zh: "analiafigarii39"
+  author_type: "Instructables"
+  link: "https://www.instructables.com/Timbre-Inteligente-Con-Seeed-Studio-XIAO-ESP32S3-S-1/"
+  image: "https://content.instructables.com/FQ0/KYL0/MXNZEW68/FQ0KYL0MXNZEW68.jpg?auto=webp&frame=1"
+  homepage: featured
+
+- name:
+    en: "Large Japanese Characters on an SSD1306 OLED"
+    zh: "在 OLED 上放大显示日文汉字"
+  description:
+    en: "A XIAO SAMD21 drives an SSD1306 OLED to show the characters for Saitama at eight times their original scale."
+    zh: "XIAO SAMD21 驱动 SSD1306 OLED，将“埼玉”两个汉字放大八倍显示。"
+  board: "XIAO SAMD21 (Seeeduino XIAO)"
+  category:
+    en: "Hardware Design"
+    zh: "硬件设计"
+  year: 2026
+  month: 12
+  release_date: 2026-12-12
+  author:
+    en: "caa45040"
+    zh: "caa45040"
+  author_type: "Other"
+  link: "https://qiita.com/caa45040/items/657977a75a6d17d8dfe1"
+  image: "https://qiita-image-store.s3.ap-northeast-1.amazonaws.com/0/840352/e3d41ba6-c44b-4fd4-aa27-b0ee68831803.jpeg"
+  homepage: featured
+
+- name:
+    en: "Round-Screen Digital Spirit Level"
+    zh: "圆屏数字水平仪"
+  description:
+    en: "The build pairs a XIAO nRF54L15 Sense or XIAO nRF52840 Sense with a 1.28-inch round display to visualize tilt as a digital bubble level."
+    zh: "使用 XIAO nRF54L15 Sense 或 XIAO nRF52840 Sense 感知倾斜，在 1.28 英寸圆屏上模拟气泡水平仪。"
+  board: "XIAO nRF54L15 Sense, XIAO nRF52840 Sense (XIAO BLE Sense)"
+  category:
+    en: "Scientific Tools"
+    zh: "科学工具"
+  year: 2026
+  month: 11
+  release_date: 2026-11-21
+  author:
+    en: "misoji engineer"
+    zh: "misoji engineer"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=qpNVRN6KP0g"
+  image: "https://i.ytimg.com/vi/qpNVRN6KP0g/hqdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "Battery-Powered Meshtastic Field Node"
+    zh: "电池供电的 Meshtastic 野外节点"
+  description:
+    en: "A XIAO nRF54L15 runs a portable Meshtastic node with a Wio-SX1262 LoRa radio and a separate Bluetooth antenna."
+    zh: "XIAO nRF54L15 搭配 Wio-SX1262 LoRa 模块和独立蓝牙天线，组成电池供电的便携式 Meshtastic 节点。"
+  board: "XIAO nRF54L15"
+  category:
+    en: "Telecommunication"
+    zh: "通信"
+  year: 2026
+  month: 12
+  release_date: 2026-12-16
+  author:
+    en: "realyuririri"
+    zh: "realyuririri"
+  author_type: "Other"
+  link: "https://www.reddit.com/r/meshtastic/comments/1ym63ux/i_built_a_meshtastic_node_with_a_xiao_nrf54l15/"
+  image: "https://i.redd.it/n3371wchaw7i1.jpeg"
+  homepage: featured
+
+- name:
+    en: "Shake-to-Change Color E-Paper Pokémon Card"
+    zh: "摇动换卡的彩色电子纸宝可梦卡"
+  description:
+    en: "A XIAO ESP32-C3 drives a color e-paper card that displays a different Pokémon card when shaken."
+    zh: "XIAO ESP32-C3 驱动彩色电子纸屏，每次摇动装置就切换一张宝可梦卡片。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "Gaming"
+    zh: "游戏"
+  year: 2026
+  month: 12
+  release_date: 2026-12-17
+  author:
+    en: "Zeroshot"
+    zh: "Zeroshot"
+  author_type: "Instructables"
+  link: "https://www.instructables.com/Electronic-E-ink-Pokemon-Card/"
+  image: "https://content.instructables.com/FDQ/ICHP/MXQGYBHD/FDQICHPMXQGYBHD.png?auto=webp&frame=1"
+  homepage: featured
+
+- name:
+    en: "E-Slate Wi-Fi Film Clapperboard"
+    zh: "E-Slate 无线电子纸场记板"
+  description:
+    en: "The XIAO ESP32-S3 Plus on the EE04 board hosts a Wi-Fi interface for updating scene and take information on an e-paper film slate."
+    zh: "EE04 板载的 XIAO ESP32-S3 Plus 提供 Wi-Fi 操作界面，方便剧组在电子纸场记板上更新场次和拍摄条次。"
+  board: "XIAO ESP32-S3 Plus"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2025
+  month: 12
+  release_date: 2025-12-31
+  author:
+    en: "gokux"
+    zh: "gokux"
+  author_type: "Instructables"
+  link: "https://www.instructables.com/E-Slate-DIY-Wi-Fi-E-Ink-Digital-Film-Clapperboard/"
+  image: "https://content.instructables.com/F0O/7R84/MJPUC8YZ/F0O7R84MJPUC8YZ.jpg?auto=webp&frame=1&width=2100"
+  homepage: featured
+
+- name:
+    en: "TRMNL Desktop Planner"
+    zh: "TRMNL 电子纸桌面日程屏"
+  description:
+    en: "The XIAO ESP32-S3 Plus in a TRMNL 7.5-inch OG DIY Kit updates a desktop e-paper display with calendar entries, weather and notes."
+    zh: "TRMNL 7.5 英寸 OG DIY 套件内的 XIAO ESP32-S3 Plus 驱动桌面电子纸屏，显示日历、天气和便签。"
+  board: "XIAO ESP32-S3 Plus"
+  category:
+    en: "IoT"
+    zh: "IoT"
+  year: 2026
+  month: 8
+  release_date: 2026-08-06
+  author:
+    en: "Huy Vector"
+    zh: "Huy Vector"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=LG4YaQB43U0"
+  image: "https://i.ytimg.com/vi/LG4YaQB43U0/hqdefault.jpg"
+  homepage: featured
+
+- name:
+    en: "InkTavla Transit and Calendar Display"
+    zh: "InkTavla 公交与日程信息屏"
+  description:
+    en: "InkTavla runs on the XIAO ESP32-S3 Plus in a TRMNL OG DIY Kit and puts Bavarian transit departures, weather and calendar events on a 7.5-inch e-paper display."
+    zh: "InkTavla 在 TRMNL OG DIY 套件的 XIAO ESP32-S3 Plus 上运行，将巴伐利亚地区的公交发车时间、天气和日程显示在 7.5 英寸电子纸屏上。"
+  board: "XIAO ESP32-S3 Plus"
+  category:
+    en: "IoT"
+    zh: "IoT"
+  year: 2026
+  month: 10
+  release_date: 2026-10-13
+  author:
+    en: "Fluddel94"
+    zh: "Fluddel94"
+  author_type: "GitHub"
+  link: "https://github.com/Fluddel94/InkTavla"
+  image: "https://raw.githubusercontent.com/Fluddel94/InkTavla/main/docs/images/display.png"
+  homepage: featured

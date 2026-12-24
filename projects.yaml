@@ -7703,3 +7703,24 @@ projects:
   image: "https://raw.githubusercontent.com/HoarderSam/ChiplessLRS/main/assets/banner.jpg"
   homepage: featured
   release_date: 2026-12-22
+
+- name:
+    en: "E-paper Internet Clock"
+    zh: "电子纸联网时钟"
+  description:
+    en: "A Wi-Fi clock built on the XIAO ePaper Display Board EE04. It fetches the time from an NTP server at startup, sets the ESP32-S3 internal clock and displays the date and time on e-paper."
+    zh: "这款联网时钟使用 XIAO 电子纸显示板 EE04，开机后通过 Wi-Fi 从 NTP 服务器获取时间，校准 ESP32-S3 内部时钟，并在电子纸屏幕上显示日期和时间。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "Smart Home"
+    zh: "智能家居"
+  year: 2026
+  month: 2
+  author:
+    en: "Profe Tolocka"
+    zh: "Profe Tolocka"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/etolocka/e-paper-internet-clock-e1c5b7"
+  image: "https://hackster.imgix.net/uploads/attachments/1926250/_IkXuEPDaZc.blob?auto=compress%2Cformat&fit=min&h=675&w=900"
+  homepage: catalog
+  release_date: 2026-02-01

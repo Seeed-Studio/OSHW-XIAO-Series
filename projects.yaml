@@ -7724,3 +7724,21 @@ projects:
   image: "https://hackster.imgix.net/uploads/attachments/1926250/_IkXuEPDaZc.blob?auto=compress%2Cformat&fit=min&h=675&w=900"
   homepage: catalog
   release_date: 2026-02-01
+- name:
+    en: "SynapSense: Wrist-Worn Seizure Detection"
+    zh: "SynapSense：腕戴式癫痫发作监测"
+  description:
+    en: "A wrist-worn prototype that watches for the shaking phase of convulsive seizures and sends a Bluetooth LE alert to a phone. Built on the Seeed Studio XIAO nRF52840 Sense (IMU + BLE) for the NYU Embedded Challenge (Fall 2026); an educational prototype, not a medical device."
+    zh: "一款腕戴原型设备：通过识别痉挛性癫痫的抖动阶段，经低功耗蓝牙向手机发送警报。基于 Seeed Studio XIAO nRF52840 Sense（IMU+蓝牙）为 NYU 嵌入式挑战赛（2026 秋季）制作；属教育原型，非医疗器械。"
+  board: "XIAO nRF52840 Sense (XIAO BLE Sense)"
+  category:
+    en: "Healthcare"
+    zh: "健康护理"
+  year: 2026
+  month: 12
+  author:
+    en: "NYURyan"
+    zh: "NYURyan"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=ZcrKJXKBbh8"
+  homepage: catalog

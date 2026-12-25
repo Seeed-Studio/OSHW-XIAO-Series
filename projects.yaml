@@ -7724,3 +7724,23 @@ projects:
   image: "https://hackster.imgix.net/uploads/attachments/1926250/_IkXuEPDaZc.blob?auto=compress%2Cformat&fit=min&h=675&w=900"
   homepage: catalog
   release_date: 2026-02-01
+- name:
+    en: "I Almost Used SPI — Then I Found XSPI on the STM32C5"
+    zh: "我差点用了 SPI——直到遇见 STM32C5 上的 XSPI"
+  description:
+    en: "A hands-on tutorial that sets up the XSPI peripheral on the Seeed Studio XIAO STM32C5 and writes a bare-metal driver from scratch to talk to the onboard 16 MB flash, comparing classic SPI with the higher-throughput XSPI interface along the way."
+    zh: "一期上手教程：在 Seeed Studio XIAO STM32C5 上配置 XSPI 外设，从零编写裸机驱动访问板载 16 MB Flash，并对比传统 SPI 与更高吞吐量的 XSPI 接口。"
+  board: "XIAO STM32C5"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 12
+  author:
+    en: "Equip Embedded"
+    zh: "Equip Embedded"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=EOyxstxWPVY"
+  image: "https://i.ytimg.com/vi/EOyxstxWPVY/maxresdefault.jpg"
+  homepage: featured
+  release_date: 2026-12-23

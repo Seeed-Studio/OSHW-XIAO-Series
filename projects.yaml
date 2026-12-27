@@ -7744,3 +7744,22 @@ projects:
   image: "https://i.ytimg.com/vi/EOyxstxWPVY/maxresdefault.jpg"
   homepage: featured
   release_date: 2026-12-23
+- name:
+    en: "Wrist-Worn BLE Seizure Alert Prototype (SynapSense v1.1)"
+    zh: "腕戴式蓝牙癫痫告警原型（SynapSense v1.1）"
+  description:
+    en: "A wrist-worn prototype that watches for the shaking phase of convulsive seizures and sends a Bluetooth LE alert to a phone. Built on the Seeed Studio XIAO nRF52840 Sense (IMU + BLE) for the NYU Embedded Challenge (Fall 2026); an educational prototype, not a medical device."
+    zh: "一款腕戴原型设备：通过识别痉挛性癫痫的抖动阶段，经低功耗蓝牙向手机发送警报。基于 Seeed Studio XIAO nRF52840 Sense（IMU+蓝牙）为 NYU 嵌入式挑战赛（2026 秋季）制作；属教育原型，非医疗器械。"
+  board: "XIAO nRF52840 Sense (XIAO BLE Sense)"
+  category:
+    en: "Healthcare"
+    zh: "健康护理"
+  year: 2026
+  month: 12
+  author:
+    en: "NYURyan"
+    zh: "NYURyan"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=ZcrKJXKBbh8"
+  homepage: catalog
+  release_date: 2026-12-12

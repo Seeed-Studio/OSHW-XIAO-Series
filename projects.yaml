@@ -7725,8 +7725,28 @@ projects:
   homepage: catalog
   release_date: 2026-02-01
 - name:
-    en: "SynapSense: Wrist-Worn Seizure Detection"
-    zh: "SynapSense：腕戴式癫痫发作监测"
+    en: "I Almost Used SPI — Then I Found XSPI on the STM32C5"
+    zh: "我差点用了 SPI——直到遇见 STM32C5 上的 XSPI"
+  description:
+    en: "A hands-on tutorial that sets up the XSPI peripheral on the Seeed Studio XIAO STM32C5 and writes a bare-metal driver from scratch to talk to the onboard 16 MB flash, comparing classic SPI with the higher-throughput XSPI interface along the way."
+    zh: "一期上手教程：在 Seeed Studio XIAO STM32C5 上配置 XSPI 外设，从零编写裸机驱动访问板载 16 MB Flash，并对比传统 SPI 与更高吞吐量的 XSPI 接口。"
+  board: "XIAO STM32C5"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 12
+  author:
+    en: "Equip Embedded"
+    zh: "Equip Embedded"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=EOyxstxWPVY"
+  image: "https://i.ytimg.com/vi/EOyxstxWPVY/maxresdefault.jpg"
+  homepage: featured
+  release_date: 2026-12-23
+- name:
+    en: "Wrist-Worn BLE Seizure Alert Prototype (SynapSense v1.1)"
+    zh: "腕戴式蓝牙癫痫告警原型（SynapSense v1.1）"
   description:
     en: "A wrist-worn prototype that watches for the shaking phase of convulsive seizures and sends a Bluetooth LE alert to a phone. Built on the Seeed Studio XIAO nRF52840 Sense (IMU + BLE) for the NYU Embedded Challenge (Fall 2026); an educational prototype, not a medical device."
     zh: "一款腕戴原型设备：通过识别痉挛性癫痫的抖动阶段，经低功耗蓝牙向手机发送警报。基于 Seeed Studio XIAO nRF52840 Sense（IMU+蓝牙）为 NYU 嵌入式挑战赛（2026 秋季）制作；属教育原型，非医疗器械。"
@@ -7742,3 +7762,4 @@ projects:
   author_type: "YouTube"
   link: "https://www.youtube.com/watch?v=ZcrKJXKBbh8"
   homepage: catalog
+  release_date: 2026-12-12

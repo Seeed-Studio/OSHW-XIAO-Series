@@ -7769,7 +7769,7 @@ projects:
   description:
     en: "A Christmas tree that moves: 3D-printed layers bend and sway while inner light and carols play, driven by the Seeed Studio XIAO ESP32S3 on a bus servo driver board with a ReSpeaker 2-Mics Pi HAT picking up voice interaction."
     zh: "一棵会动的圣诞树：3D 打印树层随音乐弯摆、内部发光并播放颂歌，由 Seeed Studio XIAO ESP32S3 配合总线舵机驱动板驱动，ReSpeaker 2-Mics Pi HAT 负责语音交互。"
-  board: "XIAO ESP32S3"
+  board: "XIAO ESP32-S3"
   category:
     en: "LED Lighting"
     zh: "LED 灯光"
@@ -7789,7 +7789,7 @@ projects:
   description:
     en: "Turns a spare Android phone into the expressive OLED brain, eyes, voice and controller of a desktop robot built on the XIAO Robot Kit, with firmware, gait examples and an expandable skill framework."
     zh: "把一部闲置安卓手机改造成桌面机器人的表达中枢——屏幕当眼睛、扬声器当嗓子、并承担控制逻辑；机身基于 XIAO Robot Kit（XIAO ESP32S3 Plus），固件、步态示例与可扩展技能框架齐全。"
-  board: "XIAO ESP32S3 Plus"
+  board: "XIAO ESP32-S3 Plus"
   category:
     en: "Robotics"
     zh: "机器人"
@@ -7809,7 +7809,7 @@ projects:
   description:
     en: "A WiFi-connected LED Christmas tree driven by the Seeed Studio XIAO ESP32S3, with a browser 3D preview that mirrors the live effect on the tree and an on-device web UI for effects and colors."
     zh: "由 Seeed Studio XIAO ESP32S3 驱动的 WiFi LED 圣诞树：浏览器端 3D 预览实时同步树上灯效，设备自带 Web 界面可切换灯效与颜色。"
-  board: "XIAO ESP32S3"
+  board: "XIAO ESP32-S3"
   category:
     en: "LED Lighting"
     zh: "LED 灯光"
@@ -7849,7 +7849,7 @@ projects:
   description:
     en: "A distraction-free E-Ink typewriter laptop: the Seeed Studio XIAO ePaper Display Board (ESP32-S3, EE05) drives the paper-like screen while a mechanical keyboard sends drafts straight to text files, with Wi-Fi sync and no notifications in sight."
     zh: "一台无干扰的墨水屏打字机笔记本：Seeed Studio XIAO ePaper Display Board（ESP32-S3，EE05）驱动类纸屏幕，机械键盘直接把稿子写进文本文件，支持 WiFi 同步，没有通知打扰。"
-  board: "XIAO ePaper Display Board (ESP32-S3, EE05)"
+  board: "XIAO ESP32-S3"
   category:
     en: "Tools & Accessories"
     zh: "工具配件"

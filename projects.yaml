@@ -7764,6 +7764,106 @@ projects:
   homepage: catalog
   release_date: 2026-12-12
 - name:
+    en: "Jingle Tree: A Dancing, Glowing Christmas Tree"
+    zh: "Jingle Tree：会跳舞、会发光的圣诞树"
+  description:
+    en: "A Christmas tree that moves: 3D-printed layers bend and sway while inner light and carols play, driven by the Seeed Studio XIAO ESP32S3 on a bus servo driver board with a ReSpeaker 2-Mics Pi HAT picking up voice interaction."
+    zh: "一棵会动的圣诞树：3D 打印树层随音乐弯摆、内部发光并播放颂歌，由 Seeed Studio XIAO ESP32S3 配合总线舵机驱动板驱动，ReSpeaker 2-Mics Pi HAT 负责语音交互。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "LED Lighting"
+    zh: "LED 灯光"
+  year: 2026
+  month: 12
+  author:
+    en: "Rahul Jeyaraj"
+    zh: "Rahul Jeyaraj"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/rahul-jeyaraj/jingle-tree-a-dancing-glowing-christmas-tree-d589b0"
+  image: "https://raw.githubusercontent.com/Seeed-Studio/OSHW-XIAO-Series/main/assets/images/community/2026-12-28/jingle-tree.jpg"
+  homepage: featured
+  release_date: 2026-12-23
+- name:
+    en: "Spark · XIAO Robot Lab"
+    zh: "Spark · XIAO 机器人实验室"
+  description:
+    en: "Turns a spare Android phone into the expressive OLED brain, eyes, voice and controller of a desktop robot built on the XIAO Robot Kit, with firmware, gait examples and an expandable skill framework."
+    zh: "把一部闲置安卓手机改造成桌面机器人的表达中枢——屏幕当眼睛、扬声器当嗓子、并承担控制逻辑；机身基于 XIAO Robot Kit（XIAO ESP32S3 Plus），固件、步态示例与可扩展技能框架齐全。"
+  board: "XIAO ESP32-S3 Plus"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 12
+  author:
+    en: "AYproject"
+    zh: "AYproject"
+  author_type: "GitHub"
+  link: "https://github.com/AYproject/XIAO-Robot-Lab"
+  image: "https://raw.githubusercontent.com/Seeed-Studio/OSHW-XIAO-Series/main/assets/images/community/2026-12-28/spark-robot-lab.jpg"
+  homepage: featured
+  release_date: 2026-12-25
+- name:
+    en: "XIAO Noodle Tree: WiFi LED Christmas Tree with 3D Preview"
+    zh: "XIAO 面条圣诞树：带 3D 预览的 WiFi LED 圣诞树"
+  description:
+    en: "A WiFi-connected LED Christmas tree driven by the Seeed Studio XIAO ESP32S3, with a browser 3D preview that mirrors the live effect on the tree and an on-device web UI for effects and colors."
+    zh: "由 Seeed Studio XIAO ESP32S3 驱动的 WiFi LED 圣诞树：浏览器端 3D 预览实时同步树上灯效，设备自带 Web 界面可切换灯效与颜色。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "LED Lighting"
+    zh: "LED 灯光"
+  year: 2026
+  month: 12
+  author:
+    en: "edison science corner"
+    zh: "edison science corner"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/e_s_c/xiao-noodle-tree-wifi-led-christmas-tree-with-3d-preview-427edc"
+  image: "https://raw.githubusercontent.com/Seeed-Studio/OSHW-XIAO-Series/main/assets/images/community/2026-12-28/xiao-noodle-tree.jpg"
+  homepage: featured
+  release_date: 2026-12-26
+- name:
+    en: "ChronoBloom: an LED Ring Clock That Nudges You to Look Up"
+    zh: "ChronoBloom：提醒你抬头看时间的 LED 环形时钟"
+  description:
+    en: "A 3D-printed three-ring NeoPixel clock on the Seeed XIAO ESP32-C3 that renders time as light patterns and gently nudges you to look up instead of at a screen, with open firmware for custom dials."
+    zh: "一台 3D 打印的三环 NeoPixel 时钟，基于 Seeed XIAO ESP32-C3：把时间变成光的图案，轻轻提醒你抬头看它而不是盯屏幕，固件开源、表盘可自定义。"
+  board: "XIAO ESP32-C3"
+  category:
+    en: "Others"
+    zh: "其他"
+  year: 2026
+  month: 7
+  author:
+    en: "Joe Schmidt"
+    zh: "Joe Schmidt"
+  author_type: "Hackster"
+  link: "https://www.hackster.io/joe-schmidt2/chronobloom-an-led-ring-clock-that-nudges-you-to-look-up-ebe86d"
+  image: "https://raw.githubusercontent.com/Seeed-Studio/OSHW-XIAO-Series/main/assets/images/community/2026-12-28/chronobloom.jpg"
+  homepage: featured
+  release_date: 2026-07-07
+- name:
+    en: "I Built a Tiny E-Ink Laptop with ESP32"
+    zh: "我用 ESP32 做了一台迷你墨水屏笔记本"
+  description:
+    en: "A distraction-free E-Ink typewriter laptop: the Seeed Studio XIAO ePaper Display Board (ESP32-S3, EE05) drives the paper-like screen while a mechanical keyboard sends drafts straight to text files, with Wi-Fi sync and no notifications in sight."
+    zh: "一台无干扰的墨水屏打字机笔记本：Seeed Studio XIAO ePaper Display Board（ESP32-S3，EE05）驱动类纸屏幕，机械键盘直接把稿子写进文本文件，支持 WiFi 同步，没有通知打扰。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 12
+  author:
+    en: "HVT Lab"
+    zh: "HVT Lab"
+  author_type: "YouTube"
+  link: "https://www.youtube.com/watch?v=6n1MkKi2LR0"
+  image: "https://raw.githubusercontent.com/Seeed-Studio/OSHW-XIAO-Series/main/assets/images/community/2026-12-28/eink-typer.jpg"
+  homepage: featured
+  release_date: 2026-12-25
+- name:
     en: "Seeed XIAO Robot Kit - SolarOS with ROS2"
     zh: "Seeed XIAO Robot Kit —— SolarOS 与 ROS2"
   description:

@@ -7863,3 +7863,23 @@ projects:
   image: "https://raw.githubusercontent.com/Seeed-Studio/OSHW-XIAO-Series/main/assets/images/community/2026-12-28/eink-typer.jpg"
   homepage: featured
   release_date: 2026-12-25
+- name:
+    en: "Seeed XIAO Robot Kit - SolarOS with ROS2"
+    zh: "Seeed XIAO Robot Kit —— SolarOS 与 ROS2"
+  description:
+    en: "SolarOS is a small text-first pocket terminal OS running on the Seeed XIAO Robot Kit (ESP32-S3): a UART shell, apps and a robot simulation/odometry bridge, with a ROS2 bridge node that streams commands and telemetry between the kit and a ROS2 host."
+    zh: "SolarOS 是一个跑在 Seeed XIAO Robot Kit（ESP32-S3）上的轻量文字终端系统：自带 UART Shell、应用与机器人仿真/里程计桥接，并通过 ROS2 桥接节点在 Kit 与 ROS2 主机之间收发指令与遥测。"
+  board: "XIAO ESP32-S3"
+  category:
+    en: "Robotics"
+    zh: "机器人"
+  year: 2026
+  month: 6
+  author:
+    en: "nilseuropa"
+    zh: "nilseuropa"
+  author_type: "GitHub"
+  link: "https://solar-os.eu/flasher.html"
+  image: ''
+  homepage: catalog
+  release_date: 2026-06-21

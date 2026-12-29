@@ -7883,3 +7883,24 @@ projects:
   image: ''
   homepage: catalog
   release_date: 2026-06-21
+
+- name:
+    en: "XIAO UF2 Flasher: Double-Click Firmware Flashing for Windows"
+    zh: "XIAO UF2 Flasher：双击刷写固件的 Windows 工具"
+  description:
+    en: "A Windows utility for flashing UF2 firmware to Seeed Studio XIAO boards. It detects bootloader drives, checks chip-family compatibility, lets users choose between multiple connected boards, and can request a 1200-baud reboot when the installed firmware supports it. The documented interface demonstrates XIAO nRF52840 flashing."
+    zh: "面向 Seeed Studio XIAO 的 Windows UF2 固件刷写工具。它识别引导盘、检查芯片系列是否匹配，并在连接多块板时提供选择；已装固件支持时，还可通过 1200 波特率串口请求重启进入刷写模式。作者的界面演示使用 XIAO nRF52840。"
+  board: "XIAO nRF52840 (XIAO BLE)"
+  category:
+    en: "Tools & Accessories"
+    zh: "工具配件"
+  year: 2026
+  month: 12
+  author:
+    en: "te9no"
+    zh: "te9no"
+  author_type: "GitHub"
+  link: "https://github.com/te9no/xiao-uf2-flasher"
+  image: "https://raw.githubusercontent.com/te9no/xiao-uf2-flasher/main/docs/screens.png"
+  homepage: featured
+  release_date: 2026-12-28

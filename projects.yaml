@@ -7904,3 +7904,108 @@ projects:
   image: "https://raw.githubusercontent.com/te9no/xiao-uf2-flasher/main/docs/screens.png"
   homepage: featured
   release_date: 2026-12-28
+
+- name:
+    en: 'Squarefoot: A GPS E-Paper Pet That Grows as You Explore'
+    zh: Squarefoot：探索新地点才能成长的 GPS 电子纸宠物
+  description:
+    en: A pocket GPS game built with a XIAO SAMD21, a GT-U7 GPS module and a 1.54-inch e-paper display. The XIAO tracks previously visited grid squares and advances a virtual creature when the user walks somewhere new, saving progress in flash.
+    zh: 以 XIAO SAMD21、GT-U7 GPS 模块和 1.54 英寸电子纸制作的口袋探索游戏。XIAO 记录已走过的网格区域，步行进入新地点时让虚拟宠物升级，并将进度保存到闪存。
+  board: XIAO SAMD21 (Seeeduino XIAO)
+  category:
+    en: Gaming
+    zh: 游戏
+  year: 2026
+  month: 12
+  author:
+    en: Grim Granite
+    zh: Grim Granite
+  author_type: YouTube
+  link: https://www.youtube.com/watch?v=EAuo1ebPZG0
+  image: https://i.ytimg.com/vi/EAuo1ebPZG0/maxresdefault.jpg
+  homepage: featured
+  release_date: '2026-12-18'
+
+- name:
+    en: Hand-Drawn Weather Display with XIAO ESP32-C6
+    zh: 用 XIAO ESP32-C6 制作手绘图案天气屏
+  description:
+    en: A beginner-friendly weather display using a XIAO ESP32-C6 and a WeAct 1.54-inch monochrome e-paper panel. The XIAO fetches Japan Meteorological Agency weather data over Wi-Fi, while a browser tool lets builders generate firmware with their own drawings.
+    zh: 面向初学者的天气显示器，使用 XIAO ESP32-C6 与 WeAct 1.54 英寸黑白电子纸。XIAO 通过 Wi-Fi 获取日本气象厅天气数据，配套网页可将用户手绘图案生成到固件中。
+  board: XIAO ESP32-C6
+  category:
+    en: IoT
+    zh: IoT
+  year: 2026
+  month: 12
+  author:
+    en: かたやまの工作室
+    zh: かたやまの工作室
+  author_type: YouTube
+  link: https://www.youtube.com/watch?v=UtDH4fYavtY
+  image: https://i.ytimg.com/vi/UtDH4fYavtY/maxresdefault.jpg
+  homepage: featured
+  release_date: '2026-12-28'
+
+- name:
+    en: A DIY TRMNL Dashboard with the 7.5-Inch OG Kit
+    zh: 用 TRMNL 7.5 英寸 OG DIY 套件自建桌面仪表盘
+  description:
+    en: A hands-on build of an e-paper dashboard using the TRMNL 7.5-inch OG DIY Kit. Its XIAO ESP32-S3 Plus driver board powers the display, and the video explores TRMNL firmware and self-hosted server options for a configurable office information screen.
+    zh: 使用 TRMNL 7.5 英寸 OG DIY 套件搭建电子纸仪表盘，由套件内 XIAO ESP32-S3 Plus 驱动板控制显示。视频实作 TRMNL 固件并探索自托管服务选项，用于可配置的办公室信息屏。
+  board: XIAO ESP32-S3 Plus
+  category:
+    en: Smart Home
+    zh: 智能家居
+  year: 2026
+  month: 12
+  author:
+    en: Switch and Click
+    zh: Switch and Click
+  author_type: YouTube
+  link: https://www.youtube.com/watch?v=n2NCbMEgPeA
+  image: https://i.ytimg.com/vi/n2NCbMEgPeA/maxresdefault.jpg
+  homepage: featured
+  release_date: '2026-12-23'
+
+- name:
+    en: Backyard Bird Detections on an EE02 E-Paper Frame
+    zh: 将后院鸟鸣识别结果显示在 EE02 电子纸相框上
+  description:
+    en: A local bird-monitoring display combining camera audio, BirdNET-Go and a Tesserae widget. BirdNET-Go recognizes calls from RTSP camera streams, and a Seeed EE02 frame powered by XIAO ESP32-S3 Plus shows the day’s detected species as an illustrated specimen sheet.
+    zh: 结合摄像头音频、BirdNET-Go 与 Tesserae 组件的本地鸟类观察显示器。BirdNET-Go 从 RTSP 音频流识别鸟鸣，采用 XIAO ESP32-S3 Plus 的 Seeed EE02 相框将当天识别到的鸟类显示成插画标本页。
+  board: XIAO ESP32-S3 Plus
+  category:
+    en: IoT
+    zh: IoT
+  year: 2026
+  month: 10
+  author:
+    en: xDaftTurtle
+    zh: xDaftTurtle
+  author_type: Reddit
+  link: https://www.reddit.com/r/homeassistant/comments/1x4k946/i_turned_my_security_cameras_into_a_backyard_bird/
+  image: https://i.redd.it/3psoyn0a45vh1.jpeg
+  homepage: featured
+  release_date: '2026-10-13'
+
+- name:
+    en: OpenDisplay EN04 and EN05 E-Paper Dashboards for Home Assistant
+    zh: 用 OpenDisplay EN04 与 EN05 制作 Home Assistant 电子纸看板
+  description:
+    en: A hands-on Home Assistant setup using Seeed OpenDisplay 7.3-inch color and 4.26-inch monochrome kits with EN04 and EN05 driver boards. Their XIAO nRF52840 Plus controllers receive display updates over Bluetooth, while the author builds dashboards with the E-Ink Dashboard integration.
+    zh: 使用 Seeed OpenDisplay 7.3 英寸彩色与 4.26 英寸黑白套件搭建 Home Assistant 看板，分别采用 EN04 与 EN05 驱动板。板载 XIAO nRF52840 Plus 通过蓝牙接收显示更新，作者使用 E-Ink Dashboard 集成编排信息页面。
+  board: XIAO nRF52840 Plus
+  category:
+    en: Smart Home
+    zh: 智能家居
+  year: 2026
+  month: 11
+  author:
+    en: Olli
+    zh: Olli
+  author_type: Other
+  link: https://smarterkram.de/12647/opendisplay-von-seeed-studio/
+  image: https://smarterkram.de/wp-content/uploads/2026/11/Seeed-Studio-OpenDisplay.jpg
+  homepage: featured
+  release_date: '2026-11-03'

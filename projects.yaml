@@ -8009,3 +8009,24 @@ projects:
   image: https://smarterkram.de/wp-content/uploads/2026/11/Seeed-Studio-OpenDisplay.jpg
   homepage: featured
   release_date: '2026-11-03'
+
+- name:
+    en: 'GrayReader: A Hand-Built E-Paper Book Reader'
+    zh: GrayReader：手工组装的电子纸阅读器
+  description:
+    en: A DIY e-reader built around the Seeed Studio XIAO ESP32-S3 Plus, a 5.76-inch Good Display e-paper panel, microSD storage and six buttons. The XIAO runs CrossInk firmware to read EPUB and text files, with local Wi-Fi book transfer and configurable sleep-screen wallpapers.
+    zh: 使用 Seeed Studio XIAO ESP32-S3 Plus、5.76 英寸 Good Display 电子纸、microSD 卡和六个按键手工组装的阅读器。XIAO 运行 CrossInk 固件，可阅读 EPUB 和文本文件，支持局域网 Wi-Fi 传书及自定义休眠壁纸。
+  board: XIAO ESP32-S3 Plus
+  category:
+    en: Tools & Accessories
+    zh: 工具配件
+  year: 2026
+  month: 12
+  author:
+    en: Hari Rajesh
+    zh: Hari Rajesh
+  author_type: GitHub
+  link: https://github.com/haricane8133/grayreader
+  image: https://raw.githubusercontent.com/haricane8133/grayreader/main/gallery/IMG_6280.jpeg
+  homepage: featured
+  release_date: '2026-12-26'

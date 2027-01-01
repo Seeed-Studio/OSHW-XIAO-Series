@@ -8030,3 +8030,20 @@ projects:
   image: https://raw.githubusercontent.com/haricane8133/grayreader/main/gallery/IMG_6280.jpeg
   homepage: featured
   release_date: '2026-12-26'
+
+- name:
+    en: Open-source smart LED candle running ESPHome over Thread
+  description:
+    en: A rechargeable, open-source LED candle built using a Seeed XIAO nRF52840, a 250 mAh LiPo battery and a 3D-printed enclosure. It runs ESPHome over Thread, enabling fully local control of brightness, flickering effects and on/off state through Home Assistant.
+  board: XIAO nRF52840 (XIAO BLE)
+  category:
+    en: Smart Home
+    zh: 智能家居
+  year: 2026
+  month: 12
+  release_date: 2026-12-30
+  author:
+    en: Localized Tech
+  author_type: YouTube
+  link: https://youtu.be/YjJv2ObKNtg
+  homepage: review
